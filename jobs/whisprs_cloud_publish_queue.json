@@ -883,7 +883,58 @@
       "scheduledSlot": null,
       "scheduledDueAt": null,
       "dispatchedPosts": []
+    },
+    {
+      "id": "whisprs_1796139327844_xy8t9r",
+      "jobId": "whisprs_anime_clean_1796135328317",
+      "title": "The Empty Tea Cup | Whisprs #Shorts",
+      "caption": "you cannot pour new peace into a heart that refuses to set down yesterday\n\n\"you cannot pour new peace into a heart that refuses to set down yesterday - even the warmest hands grow tired when they never open - let the weight slip gently through your fingers tonight - make room in the quiet for tomorrow to find you soft\" 🖤✨\n\n#whisprs #poetry #quotes #deepthoughts #healing #solitude #reels #shorts",
+      "hook": "you cannot pour new peace into a heart that refuses to set down yesterday",
+      "script": "you cannot pour new peace into a heart that refuses to set down yesterday - even the warmest hands grow tired when they never open - let the weight slip gently through your fingers tonight - make room in the quiet for tomorrow to find you soft",
+      "hashtags": "#whisprs #poetry #quotes #deepthoughts #healing #solitude #reels #shorts",
+      "videoFilename": "whisprs_anime_clean_1796135328317.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_anime_clean_1796135328317.mp4",
+      "engine": "google_flow_and_qwen_0.6",
+      "status": "pending",
+      "createdAt": "2026-12-01T15:35:27.842Z",
+      "scheduledSlot": null,
+      "scheduledDueAt": null,
+      "dispatchedPosts": []
+    },
+    {
+      "id": "whisprs_1796139327844_tt0gud",
+      "jobId": "whisprs_anime_clean_1796135532726",
+      "title": "Snow on the Pines | Whisprs #Shorts",
+      "caption": "watch how softly snow settles on the branches without breaking them\n\n\"watch how softly snow settles on the branches without breaking them - nature knows how much weight a quiet soul can hold - you do not have to carry every heavy hour at once - let the stillness thaw what hurts and rest your mind tonight\" 🖤✨\n\n#whisprs #poetry #quotes #deepthoughts #healing #solitude #reels #shorts",
+      "hook": "watch how softly snow settles on the branches without breaking them",
+      "script": "watch how softly snow settles on the branches without breaking them - nature knows how much weight a quiet soul can hold - you do not have to carry every heavy hour at once - let the stillness thaw what hurts and rest your mind tonight",
+      "hashtags": "#whisprs #poetry #quotes #deepthoughts #healing #solitude #reels #shorts",
+      "videoFilename": "whisprs_anime_clean_1796135532726.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_anime_clean_1796135532726.mp4",
+      "engine": "google_flow_and_qwen_0.6",
+      "status": "pending",
+      "createdAt": "2026-12-01T15:35:27.842Z",
+      "scheduledSlot": null,
+      "scheduledDueAt": null,
+      "dispatchedPosts": []
+    },
+    {
+      "id": "whisprs_1796139327844_xqnp26",
+      "jobId": "whisprs_anime_clean_1796136122168",
+      "title": "The Last Streetlight | Whisprs #Shorts",
+      "caption": "you do not have to shine for everyone when your own lamp is dim\n\n\"you do not have to shine for everyone when your own lamp is dim - even the quietest street still waits peacefully for morning - turn down the noise inside your mind and forgive yourself - you are allowed to rest before the next day begins\" 🖤✨\n\n#whisprs #poetry #quotes #deepthoughts #healing #solitude #reels #shorts",
+      "hook": "you do not have to shine for everyone when your own lamp is dim",
+      "script": "you do not have to shine for everyone when your own lamp is dim - even the quietest street still waits peacefully for morning - turn down the noise inside your mind and forgive yourself - you are allowed to rest before the next day begins",
+      "hashtags": "#whisprs #poetry #quotes #deepthoughts #healing #solitude #reels #shorts",
+      "videoFilename": "whisprs_anime_clean_1796136122168.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_anime_clean_1796136122168.mp4",
+      "engine": "google_flow_and_qwen_0.6",
+      "status": "pending",
+      "createdAt": "2026-12-01T15:35:27.842Z",
+      "scheduledSlot": null,
+      "scheduledDueAt": null,
+      "dispatchedPosts": []
     }
   ],
-  "updatedAt": "2026-11-30T22:45:42.725Z"
+  "updatedAt": "2026-12-01T15:35:27.842Z"
 }
