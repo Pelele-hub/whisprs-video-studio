@@ -1014,7 +1014,41 @@
       "scheduledSlot": null,
       "scheduledDueAt": null,
       "dispatchedPosts": []
+    },
+    {
+      "id": "whisprs_v3_1796336145450_9klzpt",
+      "jobId": "whisprs_v3_1796246812253",
+      "title": "I used to explain everything to people who only wanted to argue",
+      "caption": "I used to explain everything\nto people who only wanted to argue\nYou give them your honest heart\nand they still hear what they want\nSo I stopped fighting to be understood\nSometimes the quietest exit\nsaves the peace you worked so hard to build\n\n#poetry #quotes #relatable #deepthoughts #shorts",
+      "hook": "I used to explain everything to people who only wanted to argue",
+      "script": "I used to explain everything - to people who only wanted to argue - You give them your honest heart - and they still hear what they want - So I stopped fighting to be understood - Sometimes the quietest exit - saves the peace you worked so hard to build",
+      "hashtags": "#poetry #quotes #relatable #deepthoughts #shorts",
+      "videoFilename": "whisprs_v3_1796246812253.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_1796246812253.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-03T22:15:45.450Z",
+      "scheduledSlot": null,
+      "scheduledDueAt": null,
+      "dispatchedPosts": []
+    },
+    {
+      "id": "whisprs_v3_1796336148070_3zrgrq",
+      "jobId": "whisprs_v3_1796248089931",
+      "title": "You don't notice how heavy it was until you finally put it down",
+      "caption": "You don't notice how heavy it was\nuntil you finally put it down\nYou kept waiting for the noise to stop\nwhen all you needed was to leave the room\nSome chapters don't end with closure\nThey end the moment you choose peace\nand start walking toward your own sky\n\n#poetry #quotes #relatable #deepthoughts #shorts",
+      "hook": "You don't notice how heavy it was until you finally put it down",
+      "script": "You don't notice how heavy it was - until you finally put it down - You kept waiting for the noise to stop - when all you needed was to leave the room - Some chapters don't end with closure - They end the moment you choose peace - and start walking toward your own sky",
+      "hashtags": "#poetry #quotes #relatable #deepthoughts #shorts",
+      "videoFilename": "whisprs_v3_1796248089931.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_1796248089931.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-03T22:15:48.070Z",
+      "scheduledSlot": null,
+      "scheduledDueAt": null,
+      "dispatchedPosts": []
     }
   ],
-  "updatedAt": "2026-12-03T21:56:09.793Z"
+  "updatedAt": "2026-12-03T22:15:48.070Z"
 }
