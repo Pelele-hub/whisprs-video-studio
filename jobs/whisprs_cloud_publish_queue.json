@@ -926,11 +926,27 @@
       "videoFilename": "whisprs_anime_clean_1795183529683.mp4",
       "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_anime_clean_1795183529683.mp4",
       "engine": "google_flow_and_qwen_0.6",
-      "status": "pending",
+      "status": "scheduled",
       "createdAt": "2026-11-21T16:19:24.888Z",
-      "scheduledSlot": null,
-      "scheduledDueAt": null,
-      "dispatchedPosts": []
+      "scheduledSlot": "2026-12-04T08:00:00.000Z",
+      "scheduledDueAt": "2026-12-04T08:00:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6afb0092ece6dfde5fe41003",
+          "postId": "6b11e57677154279a916812e",
+          "dueAt": "2026-12-04T08:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b11e577f80adeaeb7c9b4f5",
+          "dueAt": "2026-12-04T08:00:00.000Z",
+          "status": "scheduled"
+        }
+      ],
+      "scheduledAt": "2026-12-03T21:56:08.028Z"
     },
     {
       "id": "whisprs_1796139327844_xy8t9r",
@@ -943,11 +959,27 @@
       "videoFilename": "whisprs_anime_clean_1796135328317.mp4",
       "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_anime_clean_1796135328317.mp4",
       "engine": "google_flow_and_qwen_0.6",
-      "status": "pending",
+      "status": "scheduled",
       "createdAt": "2026-12-01T15:35:27.842Z",
-      "scheduledSlot": null,
-      "scheduledDueAt": null,
-      "dispatchedPosts": []
+      "scheduledSlot": "2026-12-04T20:00:00.000Z",
+      "scheduledDueAt": "2026-12-04T20:00:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6afb0092ece6dfde5fe41003",
+          "postId": "6b11e578937dd5358c17bfb4",
+          "dueAt": "2026-12-04T20:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b11e57977154279a9168232",
+          "dueAt": "2026-12-04T20:00:00.000Z",
+          "status": "scheduled"
+        }
+      ],
+      "scheduledAt": "2026-12-03T21:56:09.793Z"
     },
     {
       "id": "whisprs_1796139327844_tt0gud",
@@ -984,5 +1016,5 @@
       "dispatchedPosts": []
     }
   ],
-  "updatedAt": "2026-12-02T16:54:32.430Z"
+  "updatedAt": "2026-12-03T21:56:09.793Z"
 }

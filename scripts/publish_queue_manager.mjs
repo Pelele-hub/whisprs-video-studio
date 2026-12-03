@@ -280,6 +280,18 @@ export async function createBufferPost({ channelId, service, text, title, videoU
 
 // Dispatch the next pending video if Buffer has available slots
 export async function dispatchNext({ publicBaseUrl } = {}) {
+  if (
+    publicBaseUrl &&
+    process.env.ALLOW_EPHEMERAL_BUFFER_DISPATCH !== 'true' &&
+    /(trycloudflare\.com|lhr\.life|localhost|127\.0\.0\.1)/i.test(publicBaseUrl)
+  ) {
+    return {
+      dispatched: false,
+      message: 'Blocked ephemeral tunnel dispatch to Buffer; cloud_whisprs_publisher.mjs handles Buffer scheduling via permanent GitHub Release URLs.',
+      pendingCount: loadQueue().filter(i => i.status === 'pending').length
+    };
+  }
+
   const items = loadQueue();
   const pendingItems = items.filter(i => i.status === 'pending');
 
