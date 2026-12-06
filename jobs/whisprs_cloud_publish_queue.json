@@ -1112,7 +1112,119 @@
         }
       ],
       "scheduledAt": "2026-12-06T02:29:28.695Z"
+    },
+    {
+      "id": "whisprs_1796597264461_2erhnv",
+      "jobId": "whisprs_v3_cli_1796593992116",
+      "title": "Not every empty chair is a loss | Whisprs #Shorts",
+      "caption": "Not every empty chair is a loss\nSome silence arrives to protect you\nYou gave too much warmth\nTo rooms that never stayed lit\nLet the door close softly now\nThe air feels lighter already\nYou finally belong to yourself\n\n#whisprs #poetry #solitude #healing #quotes",
+      "hook": "Not every empty chair is a loss",
+      "script": "Not every empty chair is a loss / Some silence arrives to protect you / You gave too much warmth / To rooms that never stayed lit / Let the door close softly now / The air feels lighter already / You finally belong to yourself",
+      "hashtags": "#whisprs #poetry #solitude #healing #quotes",
+      "videoFilename": "whisprs_v3_cli_1796593992116.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796593992116.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "scheduled",
+      "createdAt": "2026-12-06T22:47:44.461Z",
+      "publishedAt": null,
+      "scheduledAt": "2026-12-06T22:48:07.447Z",
+      "scheduledSlot": "2026-12-07T08:00:00.000Z",
+      "scheduledDueAt": "2026-12-07T08:00:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6afb0092ece6dfde5fe41003",
+          "postId": "6b15e625e73672f5f7c825ab",
+          "dueAt": "2026-12-07T08:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b15e625e64ea5ccb4eb0503",
+          "dueAt": "2026-12-07T08:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Instagram Reels (ve.s.p.e.r)",
+          "channelId": "6b15d5105ead0a865d390240",
+          "postId": "6b15e62668318216fab0f849",
+          "dueAt": "2026-12-07T08:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "id": "whisprs_1796597264485_d9tr1u",
+      "jobId": "whisprs_v3_cli_1796594913518",
+      "title": "You have rewritten that night ten times | Whisprs #Shorts",
+      "caption": "You have rewritten that night ten times\nAs if one better sentence could change it\nSome people heard you clearly\nAnd still chose not to stay\nClose the page for tonight\nThe past does not need another trial\nSleep without defending your heart\n\n#whisprs #lettinggo #midnightthoughts #poetry #peace",
+      "hook": "You have rewritten that night ten times",
+      "script": "You have rewritten that night ten times / As if one better sentence could change it / Some people heard you clearly / And still chose not to stay / Close the page for tonight / The past does not need another trial / Sleep without defending your heart",
+      "hashtags": "#whisprs #lettinggo #midnightthoughts #poetry #peace",
+      "videoFilename": "whisprs_v3_cli_1796594913518.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796594913518.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "scheduled",
+      "createdAt": "2026-12-06T22:47:44.485Z",
+      "publishedAt": null,
+      "scheduledAt": "2026-12-06T22:48:09.513Z",
+      "scheduledSlot": "2026-12-07T20:00:00.000Z",
+      "scheduledDueAt": "2026-12-07T20:00:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6afb0092ece6dfde5fe41003",
+          "postId": "6b15e627ae5ec0475a712924",
+          "dueAt": "2026-12-07T20:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b15e627e64ea5ccb4eb05c4",
+          "dueAt": "2026-12-07T20:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Instagram Reels (ve.s.p.e.r)",
+          "channelId": "6b15d5105ead0a865d390240",
+          "postId": "6b15e62816d4a81b5af6f049",
+          "dueAt": "2026-12-07T20:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
+    },
+    {
+      "id": "whisprs_1796597264557_m13a8z",
+      "jobId": "whisprs_v3_cli_1796595710564",
+      "title": "You are not late to your own life | Whisprs #Shorts",
+      "caption": "You are not late to your own life\nYou were simply rebuilding beneath the surface\nEveryone looks certain from afar\nWhile carrying unspoken doubts inside\nTake the slower road without shame\nQuiet roots weather the winter\nYour season will arrive whole\n\n#whisprs #growth #solitude #reminders #poetry",
+      "hook": "You are not late to your own life",
+      "script": "You are not late to your own life / You were simply rebuilding beneath the surface / Everyone looks certain from afar / While carrying unspoken doubts inside / Take the slower road without shame / Quiet roots weather the winter / Your season will arrive whole",
+      "hashtags": "#whisprs #growth #solitude #reminders #poetry",
+      "videoFilename": "whisprs_v3_cli_1796595710564.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796595710564.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-06T22:47:44.557Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1796597264561_s5gb79",
+      "jobId": "whisprs_v3_cli_1796596472662",
+      "title": "Notice how calm the evening gets | Whisprs #Shorts",
+      "caption": "Notice how calm the evening gets\nThe moment you stop chasing warmth\nYou do not need a louder voice\nTo make the right people listen\nKeep your softness for places that rest you\nNothing sacred begs to stay\nWhat is yours arrives gently\n\n#whisprs #innerpeace #selfrespect #poetry #shorts",
+      "hook": "Notice how calm the evening gets",
+      "script": "Notice how calm the evening gets / The moment you stop chasing warmth / You do not need a louder voice / To make the right people listen / Keep your softness for places that rest you / Nothing sacred begs to stay / What is yours arrives gently",
+      "hashtags": "#whisprs #innerpeace #selfrespect #poetry #shorts",
+      "videoFilename": "whisprs_v3_cli_1796596472662.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796596472662.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-06T22:47:44.561Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-06T02:29:28.695Z"
+  "updatedAt": "2026-12-06T22:48:09.513Z"
 }
