@@ -23,6 +23,11 @@ export const CHANNELS = [
     channelName: "Facebook Reels (Vesper)",
     channelId: '6afb007cece6dfde5fe40e7d',
     service: 'facebook'
+  },
+  {
+    channelName: "Instagram Reels (ve.s.p.e.r)",
+    channelId: '6b15d5105ead0a865d390240',
+    service: 'instagram'
   }
 ];
 
@@ -230,6 +235,11 @@ export async function createBufferPost({ channelId, service, text, title, videoU
     metadata.facebook = {
       type: 'reel'
     };
+  } else if (service === 'instagram') {
+    metadata.instagram = {
+      type: 'reel',
+      shouldShareToFeed: true
+    };
   }
 
   const input = {
@@ -405,10 +415,10 @@ export async function dispatchNext({ publicBaseUrl } = {}) {
     itemToDispatch.scheduledDueAt = dueAtIso;
     itemToDispatch.dispatchedPosts = dispatchResults;
     saveQueue(items);
-    console.log(`[Whisprs Queue Manager] SUCCESS: Video ${itemToDispatch.videoFilename} scheduled for ${dueAtIso} across YouTube and Facebook!`);
+    console.log(`[Whisprs Queue Manager] SUCCESS: Video ${itemToDispatch.videoFilename} scheduled for ${dueAtIso} across YouTube, Facebook, and Instagram!`);
     return {
       dispatched: true,
-      message: `Successfully scheduled ${itemToDispatch.videoFilename} for ${dueAtIso} on YouTube Shorts and Facebook Reels`,
+      message: `Successfully scheduled ${itemToDispatch.videoFilename} for ${dueAtIso} on YouTube Shorts, Facebook Reels, and Instagram Reels`,
       jobId: itemToDispatch.jobId,
       dueAt: dueAtIso,
       dispatchedPosts: dispatchResults,

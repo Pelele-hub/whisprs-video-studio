@@ -40,6 +40,11 @@ const CHANNELS = [
     channelName: "Facebook Reels (Vesper)",
     channelId: '6afb007cece6dfde5fe40e7d',
     service: 'facebook'
+  },
+  {
+    channelName: "Instagram Reels (ve.s.p.e.r)",
+    channelId: '6b15d5105ead0a865d390240',
+    service: 'instagram'
   }
 ];
 
@@ -210,6 +215,11 @@ async function createBufferPost({ channelId, service, text, title, videoUrl, due
   } else if (service === 'facebook') {
     metadata.facebook = {
       type: 'reel'
+    };
+  } else if (service === 'instagram') {
+    metadata.instagram = {
+      type: 'reel',
+      shouldShareToFeed: true
     };
   }
 
