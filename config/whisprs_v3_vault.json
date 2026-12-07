@@ -1,0 +1,176 @@
+{
+  "version": "3.0",
+  "description": "Curated fallback vault of Whisprs 3.0 micro-poetry specs (7-8 phrase cadence, 26-40 words, hook-first titles, 1-to-1 solitary visual prompts).",
+  "specs": [
+    {
+      "id": "whisprs_empty_chair_v3",
+      "title": "Some silence actually protects you",
+      "hook": "not every empty chair is a loss",
+      "category": "Solitude & Healing",
+      "bgm_id": "nostalgic_sorrow",
+      "hashtags": ["#whisprs", "#poetry", "#solitude", "#healing", "#quotes"],
+      "phrases": [
+        { "id": 1, "tts": "not every empty chair is a loss,", "sub": "not every empty chair is a loss", "pause_after": 0.25, "prompt": "Wide low-angle shot of a single wooden chair beside a tall rain-streaked apartment window at blue hour, empty quiet room" },
+        { "id": 2, "tts": "some silence arrives to protect you...", "sub": "some silence arrives to protect you", "pause_after": 1.25, "prompt": "Close side silhouette of a person standing motionless in shadow behind sheer linen curtains at dusk" },
+        { "id": 3, "tts": "you gave too much warmth", "sub": "you gave too much warmth", "pause_after": 0.18, "prompt": "A half-burned candle beside two cold porcelain cups on a dark timber table in a dim kitchen" },
+        { "id": 4, "tts": "to rooms that never stayed lit,", "sub": "to rooms that never stayed lit", "pause_after": 1.15, "prompt": "Distant figure walking slowly down a dark wet alleyway where only one amber doorway glows faintly" },
+        { "id": 5, "tts": "let the door close softly now.", "sub": "let the door close softly now", "pause_after": 1.05, "prompt": "Solitary hand resting briefly on a brass doorknob in an unlit hallway with muted twilight slipping beneath the door" },
+        { "id": 6, "tts": "the air feels lighter already,", "sub": "the air feels lighter already", "pause_after": 0.22, "prompt": "Back view of a person stepping onto a quiet rooftop overlooking pale twilight clouds and distant dark hills" },
+        { "id": 7, "tts": "you finally belong to yourself", "sub": "you finally belong to yourself", "pause_after": 0.0, "prompt": "Minimalist silhouette seated calmly on a wooden pier staring over stillness of dark mirror-like water at nightfall" }
+      ]
+    },
+    {
+      "id": "whisprs_half_written_v3",
+      "title": "Stop rehearsing what hurts you",
+      "hook": "you have rewritten that night ten times",
+      "category": "Letting Go",
+      "bgm_id": "pensees_intimes",
+      "hashtags": ["#whisprs", "#lettinggo", "#midnightthoughts", "#poetry", "#peace"],
+      "phrases": [
+        { "id": 1, "tts": "you have rewritten that night ten times,", "sub": "you have rewritten that night ten times", "pause_after": 0.24, "prompt": "Over-the-shoulder view of a solitary person seated at a narrow desk under a dim lamp staring at a closed notebook" },
+        { "id": 2, "tts": "as if one better sentence could change it...", "sub": "as if one better sentence could change it", "pause_after": 1.25, "prompt": "Close-up of ink pen resting motionless on blank cream paper beside deep shadows across a wooden tabletop" },
+        { "id": 3, "tts": "some people heard you clearly", "sub": "some people heard you clearly", "pause_after": 0.18, "prompt": "Two dark footprints fading along a wet concrete pavement under cold sodium light" },
+        { "id": 4, "tts": "and still chose not to stay,", "sub": "and still chose not to stay", "pause_after": 1.20, "prompt": "A solitary figure standing on an empty commuter platform watching rear train lights disappear into fog" },
+        { "id": 5, "tts": "close the page for tonight.", "sub": "close the page for tonight", "pause_after": 1.05, "prompt": "Minimalist profile of a person extinguishing a bedside lamp leaving faint amber embers in a dark room" },
+        { "id": 6, "tts": "the past does not need another trial,", "sub": "the past does not need another trial", "pause_after": 0.24, "prompt": "Silhouette standing behind frost-edged glass looking out at quiet pine trees beneath pale moonlight" },
+        { "id": 7, "tts": "sleep without defending your heart", "sub": "sleep without defending your heart", "pause_after": 0.0, "prompt": "Side silhouette of someone resting quietly beside a tall dark window as soft silver dawn touches the horizon" }
+      ]
+    },
+    {
+      "id": "whisprs_own_pace_v3",
+      "title": "Nothing blooming early stays soft",
+      "hook": "you are not late to your own life",
+      "category": "Quiet Growth",
+      "bgm_id": "solitary_cello",
+      "hashtags": ["#whisprs", "#growth", "#solitude", "#reminders", "#poetry"],
+      "phrases": [
+        { "id": 1, "tts": "you are not late to your own life,", "sub": "you are not late to your own life", "pause_after": 0.24, "prompt": "Wide shot of a solitary walker in a long dark coat crossing an empty misty meadow at early dusk" },
+        { "id": 2, "tts": "you were simply rebuilding beneath the surface...", "sub": "you were simply rebuilding beneath the surface", "pause_after": 1.25, "prompt": "Bare winter tree roots gripping dark damp earth beside a quiet forest stream in muted twilight" },
+        { "id": 3, "tts": "everyone looks certain from afar", "sub": "everyone looks certain from afar", "pause_after": 0.18, "prompt": "Distant blurred amber city windows seen from a dark high hillside overlook at night" },
+        { "id": 4, "tts": "while carrying unspoken doubts inside,", "sub": "while carrying unspoken doubts inside", "pause_after": 1.15, "prompt": "Silhouette of a person pausing under an unlit stone archway while light rain drifts past" },
+        { "id": 5, "tts": "take the slower road without shame.", "sub": "take the slower road without shame", "pause_after": 1.05, "prompt": "Long empty gravel path curving through dark silhouettes of cypress trees toward pale ochre clouds" },
+        { "id": 6, "tts": "quiet roots weather the winter,", "sub": "quiet roots weather the winter", "pause_after": 0.22, "prompt": "Single pine branch heavy with evening mist outlined against a deep charcoal sky" },
+        { "id": 7, "tts": "your season will arrive whole", "sub": "your season will arrive whole", "pause_after": 0.0, "prompt": "Calm silhouette standing at the edge of an open valley as the first warm rust stripe of sunrise appears" }
+      ]
+    },
+    {
+      "id": "whisprs_unread_messages_v3",
+      "title": "Peace arrives when proving ends",
+      "hook": "notice how calm the evening gets",
+      "category": "Inner Peace",
+      "bgm_id": "introspection",
+      "hashtags": ["#whisprs", "#innerpeace", "#selfrespect", "#poetry", "#shorts"],
+      "phrases": [
+        { "id": 1, "tts": "notice how calm the evening gets,", "sub": "notice how calm the evening gets", "pause_after": 0.24, "prompt": "Wide quiet shot of an unlit living room with rain beading along tall dark windowpanes at midnight" },
+        { "id": 2, "tts": "the moment you stop chasing warmth...", "sub": "the moment you stop chasing warmth", "pause_after": 1.25, "prompt": "A face-down dark phone beside a steaming earthenware mug on a scarred oak table in low light" },
+        { "id": 3, "tts": "you do not need a louder voice", "sub": "you do not need a louder voice", "pause_after": 0.18, "prompt": "Solitary silhouette leaning peacefully against a weathered balcony rail above quiet dark rooftops" },
+        { "id": 4, "tts": "to make the right people listen,", "sub": "to make the right people listen", "pause_after": 1.15, "prompt": "Faint warm lantern glowing inside a quiet stone cottage window across a dark field" },
+        { "id": 5, "tts": "keep your softness for places that rest you.", "sub": "keep your softness for places that rest you", "pause_after": 1.10, "prompt": "Empty wooden boat tied gently to a dark dock drifting on calm black lake water" },
+        { "id": 6, "tts": "nothing sacred begs to stay,", "sub": "nothing sacred begs to stay", "pause_after": 0.22, "prompt": "Single dry autumn leaf resting on dark wet slate stone under faint moonlight" },
+        { "id": 7, "tts": "what is yours arrives gently", "sub": "what is yours arrives gently", "pause_after": 0.0, "prompt": "Solitary figure walking calmly along a quiet coastal shoreline at dawn with soft pale cream surf" }
+      ]
+    },
+    {
+      "id": "whisprs_small_room_v3",
+      "title": "Nobody else hears how hard you tried",
+      "hook": "no one saw what tonight cost you",
+      "category": "Quiet Strength",
+      "bgm_id": "nostalgic_sorrow",
+      "hashtags": ["#whisprs", "#burnout", "#quietstrength", "#poetry", "#nightthoughts"],
+      "phrases": [
+        { "id": 1, "tts": "no one saw what tonight cost you,", "sub": "no one saw what tonight cost you", "pause_after": 0.25, "prompt": "Silhouette sitting silently on the edge of an unmade bed in a dark bedroom with dim hallway light" },
+        { "id": 2, "tts": "the polite smile that held all day...", "sub": "the polite smile that held all day", "pause_after": 1.20, "prompt": "Reflection of a tired solitary figure in a rain-spotted glass door at closing time" },
+        { "id": 3, "tts": "it takes real courage", "sub": "it takes real courage", "pause_after": 0.18, "prompt": "Lone walker climbing wet stone steps under a narrow amber streetlight in mist" },
+        { "id": 4, "tts": "to stay gentle inside a harsh week,", "sub": "to stay gentle inside a harsh week", "pause_after": 1.15, "prompt": "Faint green fern leaf growing through cracks of dark weathered brick under overcast twilight" },
+        { "id": 5, "tts": "you do not owe anyone perfection tonight.", "sub": "you do not owe anyone perfection tonight", "pause_after": 1.10, "prompt": "A coat draped over a wooden chair in an unlit hallway with soft evening shadows" },
+        { "id": 6, "tts": "set the armor by the door,", "sub": "set the armor by the door", "pause_after": 0.22, "prompt": "Boots resting beside an open threshold looking out into cool blue night air" },
+        { "id": 7, "tts": "making it here was enough", "sub": "making it here was enough", "pause_after": 0.0, "prompt": "Solitary figure standing on a quiet porch gazing up at faint stars between dark trees" }
+      ]
+    },
+    {
+      "id": "whisprs_unanswered_prayer_v3",
+      "title": "Why some doors never opened for you",
+      "hook": "maybe that closed door was mercy",
+      "category": "Faith & Perspective",
+      "bgm_id": "solitary_cello",
+      "hashtags": ["#whisprs", "#perspective", "#healing", "#poetry", "#peace"],
+      "phrases": [
+        { "id": 1, "tts": "maybe that closed door was mercy,", "sub": "maybe that closed door was mercy", "pause_after": 0.24, "prompt": "Solitary silhouette standing before a tall weathered iron gate framed in deep evening mist" },
+        { "id": 2, "tts": "disguised as delay you could not understand...", "sub": "disguised as delay you could not understand", "pause_after": 1.25, "prompt": "Dark winding mountain road veiled in drifting grey fog lit by one distant ochre bend" },
+        { "id": 3, "tts": "at the time it felt like rejection", "sub": "at the time it felt like rejection", "pause_after": 0.18, "prompt": "Rain pouring down a lonely bus shelter window at night with blurred empty street outside" },
+        { "id": 4, "tts": "now you see what it spared you from,", "sub": "now you see what it spared you from", "pause_after": 1.15, "prompt": "High ridge silhouette looking back over stormy dark valley clouds from dry quiet ground" },
+        { "id": 5, "tts": "trust the quiet detours.", "sub": "trust the quiet detours", "pause_after": 1.05, "prompt": "A narrow footpath splitting calmly into dark pine forest illuminated by soft amber twilight" },
+        { "id": 6, "tts": "something steadier waited further on,", "sub": "something steadier waited further on", "pause_after": 0.22, "prompt": "Warm glowing lantern hanging beside a timber cabin porch deep inside dark evergreens" },
+        { "id": 7, "tts": "and it fits who you became", "sub": "and it fits who you became", "pause_after": 0.0, "prompt": "Calm silhouette standing beside still reflective fjord water under clear deep dusk sky" }
+      ]
+    },
+    {
+      "id": "whisprs_heavy_mornings_v3",
+      "title": "Before the day asks anything of you",
+      "hook": "take ten quiet seconds before sunrise",
+      "category": "Gentle Mornings",
+      "bgm_id": "pensees_intimes",
+      "hashtags": ["#whisprs", "#morningcalm", "#mindfulness", "#poetry", "#breathe"],
+      "phrases": [
+        { "id": 1, "tts": "take ten quiet seconds before sunrise,", "sub": "take ten quiet seconds before sunrise", "pause_after": 0.24, "prompt": "Dark kitchen silhouette looking out a misted window before dawn over sleepy rooftops" },
+        { "id": 2, "tts": "before the world starts asking for pieces of you...", "sub": "before the world starts asking for pieces of you", "pause_after": 1.25, "prompt": "A single quiet teacup releasing thin pale steam on a dark wooden sill in blue light" },
+        { "id": 3, "tts": "you do not need all the answers", "sub": "you do not need all the answers", "pause_after": 0.18, "prompt": "Empty fog-covered bridge over calm black river water just before daybreak" },
+        { "id": 4, "tts": "just enough calm for this first hour,", "sub": "just enough calm for this first hour", "pause_after": 1.15, "prompt": "Solitary person in a wool sweater sitting calmly on wooden porch steps watching morning mist" },
+        { "id": 5, "tts": "move slowly through the noise today.", "sub": "move slowly through the noise today", "pause_after": 1.05, "prompt": "Single shadowed figure walking unhurriedly along a quiet tree-lined boulevard at dawn" },
+        { "id": 6, "tts": "let small things stay unfinished,", "sub": "let small things stay unfinished", "pause_after": 0.22, "prompt": "Half-read hardcover book resting peacefully beside glasses on a dark linen chair" },
+        { "id": 7, "tts": "your peace comes before urgency", "sub": "your peace comes before urgency", "pause_after": 0.0, "prompt": "Minimalist silhouette standing by still coastal marsh water under pale rust and cream sunrise" }
+      ]
+    },
+    {
+      "id": "whisprs_outgrown_places_v3",
+      "title": "Why familiar rooms suddenly feel tight",
+      "hook": "you did not break, you simply outgrew it",
+      "category": "Growth & Solitude",
+      "bgm_id": "introspection",
+      "hashtags": ["#whisprs", "#outgrowing", "#healing", "#poetry", "#solitude"],
+      "phrases": [
+        { "id": 1, "tts": "you did not break, you simply outgrew it,", "sub": "you did not break, you simply outgrew it", "pause_after": 0.24, "prompt": "Low-angle shot of a solitary figure standing inside a small dim room looking toward an open doorway" },
+        { "id": 2, "tts": "that version of you that tolerated less...", "sub": "that version of you that tolerated less", "pause_after": 1.25, "prompt": "Empty mirror in an unlit hallway catching faint amber twilight from an outer corridor" },
+        { "id": 3, "tts": "it feels lonely at first", "sub": "it feels lonely at first", "pause_after": 0.18, "prompt": "Back view of one person seated alone on a stone seawall facing dark night surf" },
+        { "id": 4, "tts": "to leave habits that once kept you safe,", "sub": "to leave habits that once kept you safe", "pause_after": 1.15, "prompt": "Old heavy wool coat left hanging on a wooden peg in a quiet dim entryway" },
+        { "id": 5, "tts": "do not shrink back just to belong.", "sub": "do not shrink back just to belong", "pause_after": 1.10, "prompt": "Wide desolate cliff path overlooking deep twilight ocean with steady dark horizon" },
+        { "id": 6, "tts": "the ache is just room opening up,", "sub": "the ache is just room opening up", "pause_after": 0.22, "prompt": "Wind softly parting dark tall reeds beside a quiet rural lake under faint dusk clouds" },
+        { "id": 7, "tts": "for a truer life ahead", "sub": "for a truer life ahead", "pause_after": 0.0, "prompt": "Solitary figure walking toward wide open dusk hills lit by subtle muted ochre light" }
+      ]
+    },
+    {
+      "id": "whisprs_forgive_younger_you_v3",
+      "title": "You only knew what you knew then",
+      "hook": "stop punishing yourself for surviving",
+      "category": "Self-Forgiveness",
+      "bgm_id": "nostalgic_sorrow",
+      "hashtags": ["#whisprs", "#selfforgiveness", "#healing", "#poetry", "#deepthoughts"],
+      "phrases": [
+        { "id": 1, "tts": "stop punishing yourself for surviving,", "sub": "stop punishing yourself for surviving", "pause_after": 0.24, "prompt": "Side profile silhouette sitting hunched softly beneath a dim reading lamp in deep charcoal shadow" },
+        { "id": 2, "tts": "with the only tools you had back then...", "sub": "with the only tools you had back then", "pause_after": 1.25, "prompt": "Worn wooden desk with an old brass compass and rain shadows across dark floorboards" },
+        { "id": 3, "tts": "you stayed too long in cold places", "sub": "you stayed too long in cold places", "pause_after": 0.18, "prompt": "Solitary bench covered in evening frost beneath bare dark trees beside an empty park lamp" },
+        { "id": 4, "tts": "because you still believed warmth would come,", "sub": "because you still believed warmth would come", "pause_after": 1.15, "prompt": "Small distant cabin window glowing muted amber through heavy falling twilight snow" },
+        { "id": 5, "tts": "that younger version of you deserved kindness.", "sub": "that younger version of you deserved kindness", "pause_after": 1.10, "prompt": "Calm silhouette resting one hand against rain-streaked glass staring quietly out into night" },
+        { "id": 6, "tts": "you know better now,", "sub": "you know better now", "pause_after": 0.22, "prompt": "Quiet solitary figure unlocking a wooden garden gate stepping out onto dark quiet earth" },
+        { "id": 7, "tts": "and that is enough to begin again", "sub": "and that is enough to begin again", "pause_after": 0.0, "prompt": "Wide low-angle shot walking slowly toward soft amber horizon light over silent dark water" }
+      ]
+    },
+    {
+      "id": "whisprs_quiet_return_v3",
+      "title": "When nothing feels loud anymore",
+      "hook": "healing rarely announces its arrival",
+      "category": "Solitude & Healing",
+      "bgm_id": "solitary_cello",
+      "hashtags": ["#whisprs", "#healing", "#stillness", "#poetry", "#reels"],
+      "phrases": [
+        { "id": 1, "tts": "healing rarely announces its arrival,", "sub": "healing rarely announces its arrival", "pause_after": 0.24, "prompt": "Wide quiet shot of dark mountain pines veiled in still evening mist after rainfall" },
+        { "id": 2, "tts": "it slips in without a sound...", "sub": "it slips in without a sound", "pause_after": 1.25, "prompt": "Pale dusk light falling thinly across a dusty wooden floor inside a silent room" },
+        { "id": 3, "tts": "one ordinary Tuesday afternoon", "sub": "one ordinary Tuesday afternoon", "pause_after": 0.18, "prompt": "Solitary figure riding quietly inside an almost empty dusk train watching blurred dark fields" },
+        { "id": 4, "tts": "you notice the old name doesn't sting,", "sub": "you notice the old name doesn't sting", "pause_after": 1.15, "prompt": "Ripples fading completely across a black stone reflection pool beneath twilight branches" },
+        { "id": 5, "tts": "your chest stops bracing for impact.", "sub": "your chest stops bracing for impact", "pause_after": 1.05, "prompt": "Back view silhouette standing relaxed with shoulders dropped beside an open twilight balcony" },
+        { "id": 6, "tts": "that quiet relief inside your ribs,", "sub": "that quiet relief inside your ribs", "pause_after": 0.22, "prompt": "Close shadow study of quiet curtains drifting slightly in cool night breeze" },
+        { "id": 7, "tts": "means you finally made it home", "sub": "means you finally made it home", "pause_after": 0.0, "prompt": "Single silhouette walking toward warm dim porch light beneath vast dark starry sky" }
+      ]
+    }
+  ]
+}
