@@ -1276,7 +1276,67 @@
           "status": "scheduled"
         }
       ]
+    },
+    {
+      "id": "whisprs_1796689735315_zoosb3",
+      "jobId": "whisprs_v3_cli_1796686508405",
+      "title": "No one saw what tonight cost you",
+      "caption": "No one saw what tonight cost you\nThe polite smile that held all day\nIt takes real courage\nTo stay gentle inside a harsh week\nYou do not owe anyone perfection tonight\nSet the armor by the door\nMaking it here was enough\n\n#whisprs #burnout #quietstrength #poetry #nightthoughts",
+      "hook": "No one saw what tonight cost you",
+      "script": "No one saw what tonight cost you / The polite smile that held all day / It takes real courage / To stay gentle inside a harsh week / You do not owe anyone perfection tonight / Set the armor by the door / Making it here was enough",
+      "hashtags": "#whisprs #burnout #quietstrength #poetry #nightthoughts",
+      "videoFilename": "whisprs_v3_cli_1796686508405.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796686508405.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-08T00:28:55.315Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1796689735321_8wvgb5",
+      "jobId": "whisprs_v3_cli_1796687433295",
+      "title": "Maybe that closed door was mercy",
+      "caption": "Maybe that closed door was mercy\nDisguised as delay you could not understand\nAt the time it felt like rejection\nNow you see what it spared you from\nTrust the quiet detours\nSomething steadier waited further on\nAnd it fits who you became\n\n#whisprs #perspective #healing #poetry #peace",
+      "hook": "Maybe that closed door was mercy",
+      "script": "Maybe that closed door was mercy / Disguised as delay you could not understand / At the time it felt like rejection / Now you see what it spared you from / Trust the quiet detours / Something steadier waited further on / And it fits who you became",
+      "hashtags": "#whisprs #perspective #healing #poetry #peace",
+      "videoFilename": "whisprs_v3_cli_1796687433295.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796687433295.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-08T00:28:55.321Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1796689735324_oncdjh",
+      "jobId": "whisprs_v3_cli_1796688237196",
+      "title": "Take ten quiet seconds before sunrise",
+      "caption": "Take ten quiet seconds before sunrise\nBefore the world starts asking for pieces of you\nYou do not need all the answers\nJust enough calm for this first hour\nMove slowly through the noise today\nLet small things stay unfinished\nYour peace comes before urgency\n\n#whisprs #morningcalm #mindfulness #poetry #breathe",
+      "hook": "Take ten quiet seconds before sunrise",
+      "script": "Take ten quiet seconds before sunrise / Before the world starts asking for pieces of you / You do not need all the answers / Just enough calm for this first hour / Move slowly through the noise today / Let small things stay unfinished / Your peace comes before urgency",
+      "hashtags": "#whisprs #morningcalm #mindfulness #poetry #breathe",
+      "videoFilename": "whisprs_v3_cli_1796688237196.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796688237196.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-08T00:28:55.324Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1796689735326_3m0gr1",
+      "jobId": "whisprs_v3_cli_1796688947838",
+      "title": "You did not break, you simply outgrew it",
+      "caption": "You did not break, you simply outgrew it\nThat version of you that tolerated less\nIt feels lonely at first\nTo leave habits that once kept you safe\nDo not shrink back just to belong\nThe ache is just room opening up\nFor a truer life ahead\n\n#whisprs #outgrowing #healing #poetry #solitude",
+      "hook": "You did not break, you simply outgrew it",
+      "script": "You did not break, you simply outgrew it / That version of you that tolerated less / It feels lonely at first / To leave habits that once kept you safe / Do not shrink back just to belong / The ache is just room opening up / For a truer life ahead",
+      "hashtags": "#whisprs #outgrowing #healing #poetry #solitude",
+      "videoFilename": "whisprs_v3_cli_1796688947838.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796688947838.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-08T00:28:55.326Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-07T23:05:27.254Z"
+  "updatedAt": "2026-12-08T00:29:03.832Z"
 }
