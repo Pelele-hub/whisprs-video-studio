@@ -1329,9 +1329,35 @@
       "videoFilename": "whisprs_v3_cli_1796687433295.mp4",
       "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1796687433295.mp4",
       "engine": "whisprs_3.0_flow_visual_style",
-      "status": "pending",
+      "status": "scheduled",
       "createdAt": "2026-12-08T00:28:55.321Z",
-      "publishedAt": null
+      "publishedAt": null,
+      "scheduledAt": "2026-12-09T00:12:30.198Z",
+      "scheduledSlot": "2026-12-09T20:00:00.000Z",
+      "scheduledDueAt": "2026-12-09T20:00:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6afb0092ece6dfde5fe41003",
+          "postId": "6b189cecb87eb98b6da8cae9",
+          "dueAt": "2026-12-09T20:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b189cedb49ffbcc705e9669",
+          "dueAt": "2026-12-09T20:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Instagram Reels (ve.s.p.e.r)",
+          "channelId": "6b15d5105ead0a865d390240",
+          "postId": "6b189ceea02a31f15ad3e856",
+          "dueAt": "2026-12-09T20:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "whisprs_1796689735324_oncdjh",
@@ -1424,5 +1450,5 @@
       "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-08T14:00:05.928Z"
+  "updatedAt": "2026-12-09T00:12:30.198Z"
 }
