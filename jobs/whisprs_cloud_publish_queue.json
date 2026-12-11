@@ -1552,7 +1552,37 @@
       "status": "pending",
       "createdAt": "2026-12-08T13:59:56.572Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797031571083_tpy2zz",
+      "jobId": "whisprs_v3_cli_1797029443548",
+      "title": "Most people want to be seen",
+      "caption": "Most people want to be seen\nVery few want to be known\nSo we trade real closeness\nFor a thousand hollow glances\nAnd then we wonder why\nCrowded rooms\nFeel so empty\n\n#poetry #quotes #relatable #deepthoughts #shorts",
+      "hook": "Most people want to be seen",
+      "script": "Most people want to be seen / Very few want to be known / So we trade real closeness / For a thousand hollow glances / And then we wonder why / Crowded rooms / Feel so empty",
+      "hashtags": "#whisprs #poetry #quotes #deepthoughts #reels #shorts",
+      "videoFilename": "whisprs_v3_cli_1797029443548.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797029443548.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:26:11.083Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797032477181_080v6m",
+      "jobId": "whisprs_v3_cli_1797031593914",
+      "title": "How true was it when Seneca wrote,",
+      "caption": "How true was it\nWhen Seneca wrote\nWe suffer more often in imagination\nThan in reality\nThat is why the mind\nBreaks twice over battles\nThat never happen\n\n#poetry #quotes #relatable #deepthoughts #shorts",
+      "hook": "How true was it when Seneca wrote,",
+      "script": "How true was it / When Seneca wrote / We suffer more often in imagination / Than in reality / That is why the mind / Breaks twice over battles / That never happen",
+      "hashtags": "#vesper #seneca #philosophy #quotes #mindset",
+      "videoFilename": "whisprs_v3_cli_1797031593914.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797031593914.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:41:17.182Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-11T02:46:56.204Z"
+  "updatedAt": "2026-12-11T23:41:20.459Z"
 }
