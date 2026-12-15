@@ -1686,7 +1686,67 @@
           "status": "scheduled"
         }
       ]
+    },
+    {
+      "id": "whisprs_1797293084249_nlnakd",
+      "jobId": "whisprs_v3_cli_1797288903209",
+      "title": "Iron never asks the fire why it burns,",
+      "caption": "Iron never asks the fire\nWhy it has to burn\nBecause a quiet life\nShapes nothing strong\nAnd the days that break your pride\nAre the exact ones\nForging your spine\n\n#vesper #metaphor #resilience #philosophy #shorts",
+      "hook": "Iron never asks the fire why it burns,",
+      "script": "Iron never asks the fire / Why it has to burn / Because a quiet life / Shapes nothing strong / And the days that break your pride / Are the exact ones / Forging your spine",
+      "hashtags": "#vesper #metaphor #resilience #philosophy #shorts",
+      "videoFilename": "whisprs_v3_cli_1797288903209.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797288903209.mp4",
+      "engine": "whisprs_3.0_cloudflare_flux_schnell",
+      "status": "pending",
+      "createdAt": "2026-12-15T00:04:44.248Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797293086342_x2e41b",
+      "jobId": "whisprs_v3_cli_1797289046858",
+      "title": "I read something once that said,",
+      "caption": "I read something once that said\nGrief is just all the love\nWith nowhere left to go\nAnd honestly\nThat explains why missing someone\nNever feels like hate\nIt just feels heavy\n\n#vesper #grief #love #quotes #deepthoughts",
+      "hook": "I read something once that said,",
+      "script": "I read something once that said / Grief is just all the love / With nowhere left to go / And honestly / That explains why missing someone / Never feels like hate / It just feels heavy",
+      "hashtags": "#vesper #grief #love #quotes #deepthoughts",
+      "videoFilename": "whisprs_v3_cli_1797289046858.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797289046858.mp4",
+      "engine": "whisprs_3.0_cloudflare_flux_schnell",
+      "status": "pending",
+      "createdAt": "2026-12-15T00:04:46.342Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797293087679_xgh758",
+      "jobId": "whisprs_v3_cli_1797289154298",
+      "title": "Nobody warns you how quickly people change,",
+      "caption": "Nobody warns you how quickly people change\nThe moment you stop being convenient\nYou thought they loved your heart\nThey only loved your silence\nAnd the day you finally said no\nYou met\nWho they really were\n\n#vesper #humannature #truth #boundaries #quotes",
+      "hook": "Nobody warns you how quickly people change,",
+      "script": "Nobody warns you how quickly people change / The moment you stop being convenient / You thought they loved your heart / They only loved your silence / And the day you finally said no / You met / Who they really were",
+      "hashtags": "#vesper #humannature #truth #boundaries #quotes",
+      "videoFilename": "whisprs_v3_cli_1797289154298.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797289154298.mp4",
+      "engine": "whisprs_3.0_cloudflare_flux_schnell",
+      "status": "pending",
+      "createdAt": "2026-12-15T00:04:47.679Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797293089019_8smbnm",
+      "jobId": "whisprs_v3_cli_1797290591509",
+      "title": "Carl Jung once warned,",
+      "caption": "Carl Jung once warned\nUntil you make the unconscious conscious\nIt will direct your life\nAnd you will call it fate\nThat is why the same lesson\nKeeps wearing\nDifferent faces\n\n#vesper #carljung #psychology #philosophy #quotes",
+      "hook": "Carl Jung once warned,",
+      "script": "Carl Jung once warned / Until you make the unconscious conscious / It will direct your life / And you will call it fate / That is why the same lesson / Keeps wearing / Different faces",
+      "hashtags": "#vesper #carljung #psychology #philosophy #quotes",
+      "videoFilename": "whisprs_v3_cli_1797290591509.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797290591509.mp4",
+      "engine": "whisprs_3.0_cloudflare_flux_schnell",
+      "status": "pending",
+      "createdAt": "2026-12-15T00:04:49.019Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-13T01:22:49.209Z"
+  "updatedAt": "2026-12-15T00:04:49.020Z"
 }
