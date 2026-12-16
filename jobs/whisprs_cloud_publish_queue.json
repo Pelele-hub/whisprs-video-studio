@@ -1879,7 +1879,37 @@
       "status": "pending",
       "createdAt": "2026-12-16T19:48:23.647Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797454607577_3j8t4z",
+      "jobId": "whisprs_v3_cli_1797451718842",
+      "title": "Someone told me once,",
+      "caption": "Someone told me once\nAdulthood is mostly learning\nHow to forgive people\nWho never apologized\nAnd honestly\nNothing tests your character more\nThan staying soft anyway\n\n#vesper #growingup #quotes #relatable #deepthoughts",
+      "hook": "Someone told me once,",
+      "script": "Someone told me once / Adulthood is mostly learning / How to forgive people / Who never apologized / And honestly / Nothing tests your character more / Than staying soft anyway",
+      "hashtags": "#vesper #growingup #quotes #relatable #deepthoughts",
+      "videoFilename": "whisprs_v3_cli_1797451718842.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797451718842.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-16T20:56:47.577Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797454607584_5fiptv",
+      "jobId": "whisprs_v3_cli_1797454075451",
+      "title": "Albert Camus once wrote,",
+      "caption": "Albert Camus once wrote\nIn the midst of winter\nI found there was within me\nAn invincible summer\nAnd that is what cold seasons reveal\nWhat survives\nWas never fragile\n\n#vesper #camus #literature #quotes #philosophy",
+      "hook": "Albert Camus once wrote,",
+      "script": "Albert Camus once wrote / In the midst of winter / I found there was within me / An invincible summer / And that is what cold seasons reveal / What survives / Was never fragile",
+      "hashtags": "#vesper #camus #literature #quotes #philosophy",
+      "videoFilename": "whisprs_v3_cli_1797454075451.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797454075451.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-16T20:56:47.584Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-16T19:49:09.718Z"
+  "updatedAt": "2026-12-16T20:57:00.715Z"
 }
