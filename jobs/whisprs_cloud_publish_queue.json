@@ -1849,7 +1849,37 @@
           "status": "scheduled"
         }
       ]
+    },
+    {
+      "id": "whisprs_1797450503638_9cn0w9",
+      "jobId": "whisprs_v3_cli_1797448297925",
+      "title": "When we are young we chase certainty,",
+      "caption": "When we are young\nWe trade our peace to look important\nAnd when we grow older\nWe would trade everything important\nJust to have one quiet morning\nWith nobody\nExpecting anything\n\n#vesper #perspective #life #quotes #poetry",
+      "hook": "When we are young we chase certainty,",
+      "script": "When we are young / We trade our peace to look important / And when we grow older / We would trade everything important / Just to have one quiet morning / With nobody / Expecting anything",
+      "hashtags": "#vesper #perspective #life #quotes #poetry",
+      "videoFilename": "whisprs_v3_cli_1797448297925.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_cli_1797448297925.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:48:23.638Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797450503647_le7xus",
+      "jobId": "whisprs_v3_1797450117109",
+      "title": "A lighthouse never runs after ships,",
+      "caption": "A lighthouse never chases ships\nAcross the open sea\nIt simply keeps its own light burning\nBecause the right vessels\nAlready know how to find\nWhat refuses\nTo drift\n\n#vesper #metaphor #selfrespect #quotes #shorts",
+      "hook": "A lighthouse never runs after ships,",
+      "script": "A lighthouse never chases ships / Across the open sea / It simply keeps its own light burning / Because the right vessels / Already know how to find / What refuses / To drift",
+      "hashtags": "#vesper #metaphor #selfrespect #quotes #shorts",
+      "videoFilename": "whisprs_v3_1797450117109.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/whisprs_v3_1797450117109.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:48:23.647Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-16T06:41:38.325Z"
+  "updatedAt": "2026-12-16T19:49:09.718Z"
 }
