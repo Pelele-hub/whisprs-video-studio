@@ -2011,7 +2011,67 @@
           "status": "scheduled"
         }
       ]
+    },
+    {
+      "id": "whisprs_1797623921002_cq9pvu",
+      "jobId": "vesper_v3_vesper_reflection_cost_v4_1797623905442",
+      "title": "Nobody tells you the price of peace,",
+      "caption": "Nobody tells you the price of peace\nUntil your phone stops ringing\nAt first the quiet feels like loss\nLike you left the party too early\nThen one morning you wake up\nAnd realize silence\nWas never loneliness\n\n#quotes #poetry #deepthoughts",
+      "hook": "Nobody tells you the price of peace,",
+      "script": "Nobody tells you the price of peace / Until your phone stops ringing / At first the quiet feels like loss / Like you left the party too early / Then one morning you wake up / And realize silence / Was never loneliness",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_reflection_cost_v4_1797623905442.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_reflection_cost_v4_1797623905442.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:58:41.002Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797623935088_pdi4hq",
+      "jobId": "vesper_v3_vesper_quote_aurelius_v5_1797623921006",
+      "title": "Marcus Aurelius once wrote,",
+      "caption": "Marcus Aurelius once wrote\nWaste no more time arguing\nAbout what a good person should be\nJust be one\nBecause character never announces itself\nIt simply shows up\nWhen nobody watches\n\n#quotes #poetry #deepthoughts",
+      "hook": "Marcus Aurelius once wrote,",
+      "script": "Marcus Aurelius once wrote / Waste no more time arguing / About what a good person should be / Just be one / Because character never announces itself / It simply shows up / When nobody watches",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_quote_aurelius_v5_1797623921006.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_quote_aurelius_v5_1797623921006.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:58:55.088Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797623950185_exmkro",
+      "jobId": "vesper_v3_vesper_chiasmus_presence_v5_1797623935092",
+      "title": "We spend half our lives waiting,",
+      "caption": "We spend half our lives waiting\nFor a calmer season to begin\nThinking happiness lives on the other side\nOf one more finished race\nUntil one quiet evening teaches you\nThe life you kept postponing\nWas already passing\n\n#quotes #poetry #deepthoughts",
+      "hook": "We spend half our lives waiting,",
+      "script": "We spend half our lives waiting / For a calmer season to begin / Thinking happiness lives on the other side / Of one more finished race / Until one quiet evening teaches you / The life you kept postponing / Was already passing",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_chiasmus_presence_v5_1797623935092.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_chiasmus_presence_v5_1797623935092.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:59:10.185Z",
+      "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797623964472_zvgzen",
+      "jobId": "vesper_v3_vesper_metaphor_river_v5_1797623950189",
+      "title": "Nobody blames a river for curving,",
+      "caption": "Nobody blames a river for curving\nAround stone it cannot break\nIt never fights the mountain\nIt simply finds another way down\nSo stop calling your detours failure\nSometimes bending\nIs how water reaches the sea\n\n#quotes #poetry #deepthoughts",
+      "hook": "Nobody blames a river for curving,",
+      "script": "Nobody blames a river for curving / Around stone it cannot break / It never fights the mountain / It simply finds another way down / So stop calling your detours failure / Sometimes bending / Is how water reaches the sea",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_metaphor_river_v5_1797623950189.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_metaphor_river_v5_1797623950189.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:59:24.472Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-18T00:51:03.720Z"
+  "updatedAt": "2026-12-18T20:13:40.515Z"
 }
