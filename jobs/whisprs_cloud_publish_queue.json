@@ -2178,7 +2178,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T19:56:20.410Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797710382551_makvji",
+      "jobId": "vesper_v3_vesper_metaphor_roots_v6_1797710367862",
+      "title": "Nobody applauds a seed,",
+      "caption": "Nobody applauds a seed\nWhile it breaks open in the dark\nAll the real strength happens underground\nWhere no one is watching or clapping\nSo if your season feels invisible right now\nRemember roots\nAlways come first\n\n#quotes #poetry #deepthoughts",
+      "hook": "Nobody applauds a seed,",
+      "script": "Nobody applauds a seed / While it breaks open in the dark / All the real strength happens underground / Where no one is watching or clapping / So if your season feels invisible right now / Remember roots / Always come first",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_metaphor_roots_v6_1797710367862.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_metaphor_roots_v6_1797710367862.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T19:59:42.551Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T19:56:24.802Z"
+  "updatedAt": "2026-12-19T19:59:46.756Z"
 }
