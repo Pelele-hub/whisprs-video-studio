@@ -2298,7 +2298,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T21:36:05.439Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797716372112_8n8oz9",
+      "jobId": "vesper_v3_vesper_metaphor_lighthouse_fog_v8_1797716357739",
+      "title": "A lantern in thick fog,",
+      "caption": "A lantern in thick fog\nNever shouts at the mist to leave\nIt cannot clear the whole horizon\nAnd it does not try\nIt simply warms the three feet beside it\nWhich is always enough\nFor the next step\n\n#quotes #poetry #deepthoughts",
+      "hook": "A lantern in thick fog,",
+      "script": "A lantern in thick fog / Never shouts at the mist to leave / It cannot clear the whole horizon / And it does not try / It simply warms the three feet beside it / Which is always enough / For the next step",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_metaphor_lighthouse_fog_v8_1797716357739.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_metaphor_lighthouse_fog_v8_1797716357739.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T21:39:32.112Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T21:36:09.977Z"
+  "updatedAt": "2026-12-19T21:39:36.442Z"
 }
