@@ -2208,7 +2208,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T20:03:02.691Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797711711215_mge3qx",
+      "jobId": "vesper_v3_vesper_quote_rilke_v7_1797711696102",
+      "title": "Rainer Maria Rilke once wrote,",
+      "caption": "Rainer Maria Rilke once wrote\nBe patient toward all that is unsolved\nAnd try to love the questions themselves\nBecause answers forced too early\nNever teach you how to live\nSome truths only open\nWhen you stop rushing them\n\n#quotes #poetry #deepthoughts",
+      "hook": "Rainer Maria Rilke once wrote,",
+      "script": "Rainer Maria Rilke once wrote / Be patient toward all that is unsolved / And try to love the questions themselves / Because answers forced too early / Never teach you how to live / Some truths only open / When you stop rushing them",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_quote_rilke_v7_1797711696102.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_quote_rilke_v7_1797711696102.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T20:21:51.215Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T20:03:06.928Z"
+  "updatedAt": "2026-12-19T20:21:55.491Z"
 }
