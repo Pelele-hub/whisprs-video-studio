@@ -2283,7 +2283,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T21:32:26.500Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797716165439_gyjxe2",
+      "jobId": "vesper_v3_vesper_chiasmus_presence_busy_v8_1797716150300",
+      "title": "We fill every quiet hour,",
+      "caption": "We fill every quiet hour\nSo we never have to hear ourselves think\nWe call exhaustion importance\nAnd stillness laziness\nUntil our bodies force the pause we refused\nAnd teach us rest\nWas never earned by breaking\n\n#quotes #poetry #deepthoughts",
+      "hook": "We fill every quiet hour,",
+      "script": "We fill every quiet hour / So we never have to hear ourselves think / We call exhaustion importance / And stillness laziness / Until our bodies force the pause we refused / And teach us rest / Was never earned by breaking",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_chiasmus_presence_busy_v8_1797716150300.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_chiasmus_presence_busy_v8_1797716150300.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T21:36:05.439Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T21:32:32.409Z"
+  "updatedAt": "2026-12-19T21:36:09.977Z"
 }
