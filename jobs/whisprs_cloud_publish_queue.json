@@ -2148,7 +2148,22 @@
       "status": "pending",
       "createdAt": "2026-12-18T19:59:24.472Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797709964968_ss3xlv",
+      "jobId": "vesper_v3_vesper_quote_dostoevsky_v6_1797709946991",
+      "title": "Fyodor Dostoevsky once wrote,",
+      "caption": "Fyodor Dostoevsky once wrote\nThe mystery of human existence\nLies not in just staying alive\nBut in finding something to live for\nAnd that is why comfort alone\nNever makes a soul\nFeel whole\n\n#quotes #poetry #deepthoughts",
+      "hook": "Fyodor Dostoevsky once wrote,",
+      "script": "Fyodor Dostoevsky once wrote / The mystery of human existence / Lies not in just staying alive / But in finding something to live for / And that is why comfort alone / Never makes a soul / Feel whole",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_quote_dostoevsky_v6_1797709946991.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_quote_dostoevsky_v6_1797709946991.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T19:52:44.968Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T15:05:38.247Z"
+  "updatedAt": "2026-12-19T19:52:51.262Z"
 }
