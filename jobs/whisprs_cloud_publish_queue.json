@@ -2253,7 +2253,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T20:28:30.824Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797712327562_6o8136",
+      "jobId": "vesper_v3_vesper_chiasmus_memory_v7_1797712311979",
+      "title": "We rehearse every sharp sentence,",
+      "caption": "We rehearse every sharp sentence\nThinking clever words win the moment\nBut years after a hard conversation\nNobody remembers who sounded smartest\nThey only remember who stayed steady\nWhen the room\nLost its balance\n\n#quotes #poetry #deepthoughts",
+      "hook": "We rehearse every sharp sentence,",
+      "script": "We rehearse every sharp sentence / Thinking clever words win the moment / But years after a hard conversation / Nobody remembers who sounded smartest / They only remember who stayed steady / When the room / Lost its balance",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_chiasmus_memory_v7_1797712311979.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_chiasmus_memory_v7_1797712311979.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T20:32:07.562Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T20:28:35.225Z"
+  "updatedAt": "2026-12-19T20:32:11.769Z"
 }
