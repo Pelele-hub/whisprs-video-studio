@@ -25,6 +25,10 @@ jobs:
       - name: Schedule Upcoming Posts in Buffer (8AM & 8PM Casablanca)
         env:
           BUFFER_WHISPRS_TOKEN: ${{ secrets.BUFFER_WHISPRS_TOKEN || secrets.BUFFER_TOKEN }}
+          YT_DIRECT_ENABLED: 'true'
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           node scripts/cloud_whisprs_publisher.mjs
 
