@@ -2268,7 +2268,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T20:32:07.562Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797715946500_zrlhbq",
+      "jobId": "vesper_v3_vesper_quote_epictetus_v8_1797715930317",
+      "title": "Epictetus once reminded us,",
+      "caption": "Epictetus once reminded us\nIt is not things that disturb you\nBut your judgments about those things\nTwo people walk through the exact same storm\nOne calls it ruin and the other calls it training\nBecause the weight changes\nThe moment you rename it\n\n#quotes #poetry #deepthoughts",
+      "hook": "Epictetus once reminded us,",
+      "script": "Epictetus once reminded us / It is not things that disturb you / But your judgments about those things / Two people walk through the exact same storm / One calls it ruin and the other calls it training / Because the weight changes / The moment you rename it",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_quote_epictetus_v8_1797715930317.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_quote_epictetus_v8_1797715930317.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T21:32:26.500Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T20:32:11.769Z"
+  "updatedAt": "2026-12-19T21:32:32.409Z"
 }
