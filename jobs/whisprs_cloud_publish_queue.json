@@ -2223,7 +2223,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T20:21:51.215Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797711915435_4trs1c",
+      "jobId": "vesper_v3_vesper_truth_boundaries_v7_1797711900734",
+      "title": "The strangest thing about healing,",
+      "caption": "The strangest thing about healing\nIs how selfish it feels at first\nWhen you spend years keeping everyone else steady\nSimply setting your own cup down\nFeels like betrayal\nUntil you learn guilt\nIs just an old habit\n\n#quotes #poetry #deepthoughts",
+      "hook": "The strangest thing about healing,",
+      "script": "The strangest thing about healing / Is how selfish it feels at first / When you spend years keeping everyone else steady / Simply setting your own cup down / Feels like betrayal / Until you learn guilt / Is just an old habit",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_truth_boundaries_v7_1797711900734.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_truth_boundaries_v7_1797711900734.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T20:25:15.435Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T20:21:55.491Z"
+  "updatedAt": "2026-12-19T20:25:19.663Z"
 }
