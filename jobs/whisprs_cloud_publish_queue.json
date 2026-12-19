@@ -2163,7 +2163,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T19:52:44.968Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797710180410_31j1rc",
+      "jobId": "vesper_v3_vesper_chiasmus_mirrors_v6_1797710165399",
+      "title": "Everyone asks for honesty,",
+      "caption": "Everyone asks for honesty\nUntil it sounds a little too plain\nWe praise the people who keep us comfortable\nAnd quietly resent the ones who wake us up\nBecause flattery feels like warmth\nEven when it leaves you\nAsleep\n\n#quotes #poetry #deepthoughts",
+      "hook": "Everyone asks for honesty,",
+      "script": "Everyone asks for honesty / Until it sounds a little too plain / We praise the people who keep us comfortable / And quietly resent the ones who wake us up / Because flattery feels like warmth / Even when it leaves you / Asleep",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_chiasmus_mirrors_v6_1797710165399.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_chiasmus_mirrors_v6_1797710165399.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T19:56:20.410Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T19:52:51.262Z"
+  "updatedAt": "2026-12-19T19:56:24.802Z"
 }
