@@ -2313,7 +2313,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T21:39:32.112Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797716669489_wtbvxc",
+      "jobId": "vesper_v3_vesper_found_quote_grief_v8_1797716654139",
+      "title": "Nobody warns you about the grief,",
+      "caption": "Nobody warns you about the grief\nOf outgrowing an older version of yourself\nYou miss how easily you used to trust\nEven though you know why you had to harden\nAnd honestly\nMaturity is learning to carry wisdom\nWithout losing your tenderness\n\n#quotes #poetry #deepthoughts",
+      "hook": "Nobody warns you about the grief,",
+      "script": "Nobody warns you about the grief / Of outgrowing an older version of yourself / You miss how easily you used to trust / Even though you know why you had to harden / And honestly / Maturity is learning to carry wisdom / Without losing your tenderness",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_found_quote_grief_v8_1797716654139.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_found_quote_grief_v8_1797716654139.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T21:44:29.489Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T21:39:36.442Z"
+  "updatedAt": "2026-12-19T21:44:34.011Z"
 }
