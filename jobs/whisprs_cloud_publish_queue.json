@@ -2193,7 +2193,22 @@
       "status": "pending",
       "createdAt": "2026-12-19T19:59:42.551Z",
       "publishedAt": null
+    },
+    {
+      "id": "whisprs_1797710582691_8n0p1l",
+      "jobId": "vesper_v3_vesper_found_quote_time_v6_1797710568274",
+      "title": "I read a line once that said,",
+      "caption": "I read a line once that said\nYou are never as behind as you fear\nYou were just measuring your pace\nAgainst someone else's clock\nAnd honestly\nNothing steals your joy faster\nThan borrowing another life\n\n#quotes #poetry #deepthoughts",
+      "hook": "I read a line once that said,",
+      "script": "I read a line once that said / You are never as behind as you fear / You were just measuring your pace / Against someone else's clock / And honestly / Nothing steals your joy faster / Than borrowing another life",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_vesper_found_quote_time_v6_1797710568274.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_found_quote_time_v6_1797710568274.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "pending",
+      "createdAt": "2026-12-19T20:03:02.691Z",
+      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-19T19:59:46.756Z"
+  "updatedAt": "2026-12-19T20:03:06.928Z"
 }
