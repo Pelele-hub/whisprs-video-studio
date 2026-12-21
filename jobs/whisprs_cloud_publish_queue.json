@@ -2260,6 +2260,13 @@
           "postId": "6b2873a80a2e7b2b42aa8501",
           "dueAt": "2026-12-21T20:11:00.000Z",
           "status": "scheduled"
+        },
+        {
+          "channel": "Dailymotion",
+          "channelId": "x6xy1eu",
+          "dueAt": "2026-12-21T20:11:00.000Z",
+          "status": "pending_direct",
+          "transport": "dailymotion_direct_immediate"
         }
       ]
     },
@@ -2301,6 +2308,13 @@
           "postId": "6b297af9e908067196730253",
           "dueAt": "2026-12-22T08:23:00.000Z",
           "status": "scheduled"
+        },
+        {
+          "channel": "Dailymotion",
+          "channelId": "x6xy1eu",
+          "dueAt": "2026-12-22T08:23:00.000Z",
+          "status": "pending_direct",
+          "transport": "dailymotion_direct_immediate"
         }
       ]
     },
@@ -2440,5 +2454,5 @@
       "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-21T19:16:09.651Z"
+  "updatedAt": "2026-12-21T20:04:41.083Z"
 }
