@@ -10,6 +10,10 @@ import {
   fetchYouTubeChannelPosts,
   scheduleYouTubeShort
 } from './youtube_direct_publisher.mjs';
+import {
+  hasDailymotionDirectConfig,
+  publishDailymotionVideo
+} from './dailymotion_direct_publisher.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -275,6 +279,20 @@ export function buildWhisprsYouTubeMetadata(item) {
   };
 }
 
+export function buildWhisprsDailymotionMetadata(item) {
+  const baseDesc = String(item?.caption || item?.title || '').trim();
+  const rawTags = String(item?.hashtags || '')
+    .split(/\s+/)
+    .map(t => t.replace(/^#+/, '').trim())
+    .filter(Boolean);
+  const tags = Array.from(new Set(['vesper', 'whisprs', ...rawTags, 'quotes', 'poetry', 'deepthoughts'])).slice(0, 10);
+  return {
+    title: item?.title || 'Vesper Reflections',
+    description: baseDesc,
+    tags
+  };
+}
+
 async function createBufferPost({ channelId, service, text, title, videoUrl, dueAt }) {
   const metadata = {};
   if (service === 'youtube') {
@@ -352,6 +370,7 @@ export async function runDailyWhisprsPublish({ dryRun = false } = {}) {
   const pendingItems = items.filter(i => i.status === 'pending');
 
   const youtubeDirect = hasYouTubeDirectConfig();
+  const dailymotionDirect = hasDailymotionDirectConfig();
   const youtubeImmediatePublic = youtubeDirect && parseBoolEnv(process.env.YT_IMMEDIATE_PUBLIC, true);
   const hasPendingDirect = items.some(item =>
     (item.dispatchedPosts || []).some(d => d.status === 'pending_direct')
@@ -466,6 +485,64 @@ export async function runDailyWhisprsPublish({ dryRun = false } = {}) {
           target.ytEntry.lastAttemptAt = new Date().toISOString();
           queueDirty = true;
           console.error(`[Cloud Scheduler] ✗ Immediate YouTube publish failed for ${target.item.id}:`, err.message);
+        }
+      }
+    }
+  }
+
+  if (dailymotionDirect) {
+    const nowMs = Date.now();
+    const dmDueEntries = [];
+    for (const item of items) {
+      const dmEntry = (item.dispatchedPosts || []).find(
+        d => ((d.channel || '').toLowerCase() === 'dailymotion' || d.transport === 'dailymotion_direct_immediate') && d.status === 'pending_direct'
+      );
+      if (!dmEntry || !dmEntry.dueAt) continue;
+      const dueMs = new Date(dmEntry.dueAt).getTime();
+      if (Number.isFinite(dueMs) && nowMs >= dueMs - IMMEDIATE_EARLY_WINDOW_MS) {
+        dmDueEntries.push({ item, dmEntry, dueMs });
+      }
+    }
+    dmDueEntries.sort((a, b) => a.dueMs - b.dueMs);
+
+    if (dmDueEntries.length > 0) {
+      const target = dmDueEntries[0];
+      if (dryRun) {
+        console.log(`[Cloud Scheduler] [dryRun] Would publish Dailymotion immediately as public: "${target.item.title || target.item.id}" (dueAt=${target.dmEntry.dueAt})`);
+        directPublishedRuns.push({ id: target.item.id, channel: 'Dailymotion', dueAt: target.dmEntry.dueAt, dryRun: true });
+      } else {
+        const dmMeta = buildWhisprsDailymotionMetadata(target.item);
+        console.log(`[Cloud Scheduler] Publishing due Dailymotion video immediately as public: "${dmMeta.title}" (slot ${target.dmEntry.dueAt})...`);
+        try {
+          const dmRes = await publishDailymotionVideo({
+            videoUrl: target.item.cloudVideoUrl,
+            title: dmMeta.title,
+            description: dmMeta.description,
+            tags: dmMeta.tags,
+            visibility: 'public',
+            isForKids: false
+          });
+          const publishedAtIso = new Date().toISOString();
+          target.dmEntry.postId = dmRes.postId;
+          target.dmEntry.channelId = dmRes.profileId;
+          target.dmEntry.dueAt = dmRes.dueAt || publishedAtIso;
+          target.dmEntry.publishedAt = publishedAtIso;
+          target.dmEntry.status = 'sent';
+          target.dmEntry.externalLink = dmRes.videoUrl;
+          target.dmEntry.transport = 'dailymotion_direct_immediate';
+          delete target.dmEntry.error;
+          target.item.publishedAt = target.item.publishedAt || publishedAtIso;
+          if (target.item.status === 'partially_scheduled' && target.item.dispatchedPosts.every(d => d.status !== 'error')) {
+            target.item.status = 'scheduled';
+          }
+          queueDirty = true;
+          directPublishedRuns.push({ id: target.item.id, channel: 'Dailymotion', postId: dmRes.postId, videoUrl: dmRes.videoUrl });
+          console.log(`[Cloud Scheduler] ✓ Dailymotion PUBLISHED PUBLIC (${dmRes.videoUrl})`);
+        } catch (err) {
+          target.dmEntry.error = err.message;
+          target.dmEntry.lastAttemptAt = new Date().toISOString();
+          queueDirty = true;
+          console.error(`[Cloud Scheduler] ✗ Immediate Dailymotion publish failed for ${target.item.id}:`, err.message);
         }
       }
     }
@@ -627,6 +704,17 @@ export async function runDailyWhisprsPublish({ dryRun = false } = {}) {
         });
         allSuccess = false;
       }
+    }
+
+    if (dailymotionDirect) {
+      console.log(`[Cloud Scheduler] ⏳ Dailymotion DEFERRED to immediate public upload at ${dueAtIso}`);
+      dispatched.push({
+        channel: 'Dailymotion',
+        channelId: process.env.DM_PROFILE_ID || 'dailymotion',
+        dueAt: dueAtIso,
+        status: 'pending_direct',
+        transport: 'dailymotion_direct_immediate'
+      });
     }
 
     const anySucceeded = dispatched.some(d => (d.postId || d.status === 'pending_direct') && d.status !== 'error');
