@@ -2,7 +2,8 @@ name: Whisprs 8AM & 8PM Buffer Scheduler
 
 on:
   schedule:
-    # Run right after 08:00 & 20:00 Casablanca publish times (+ backup windows in case of GitHub cron delays)
+    # Run right at 08:00 & 20:00 Casablanca (handles both WET UTC+0 and WEST UTC+1 + backup windows)
+    - cron: '2 7,8,19,20 * * *'
     - cron: '23 1,9,13,21 * * *'
   workflow_dispatch: # Allows manual trigger from GitHub Actions tab anytime
 
@@ -26,6 +27,7 @@ jobs:
         env:
           BUFFER_WHISPRS_TOKEN: ${{ secrets.BUFFER_WHISPRS_TOKEN || secrets.BUFFER_TOKEN }}
           YT_DIRECT_ENABLED: 'true'
+          YT_IMMEDIATE_PUBLIC: 'true'
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

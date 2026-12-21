@@ -10,8 +10,9 @@ import fs from 'fs';
 import path from 'path';
 import { spawn } from 'child_process';
 import { fileURLToPath } from 'url';
-import { generateDynamicVisualPrompts } from './dynamic_prompt_engine.mjs';
+import { generateAgentPromptBatch } from './dynamic_prompt_engine.mjs';
 import { produceWhisprsSlow5Master } from './produce_whisprs_slow5_master.mjs';
+import { WHISPRS_CLOUDFLARE_STYLE } from './cloudflare_image_client.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -86,12 +87,12 @@ function pickRandomBgmId() {
 
 function resolvePauseAfter(rawPause, idx, total) {
   if (idx === total - 1) return 0.0;
-  const isCoupletTurn = idx % 2 === 1;
   const parsed = Number(rawPause);
-  if (Number.isFinite(parsed)) {
-    return isCoupletTurn ? Math.max(1.0, Math.min(1.4, parsed)) : parsed;
+  if (Number.isFinite(parsed) && parsed >= 0.05) {
+    return Math.min(1.6, parsed);
   }
-  return isCoupletTurn ? 1.15 : 0.24;
+  if (idx >= total - 3) return 0.72;
+  return idx % 2 === 1 ? 1.05 : 0.65;
 }
 
 function convertCustomTextToPhrases(customText, customPrompts = []) {
@@ -135,27 +136,29 @@ async function generateSpecWithGemini(topic, usedSet) {
 
   const recentExamples = Array.from(usedSet).slice(-8).join(' | ');
   const topicDirective = topic
-    ? `Center the poem delicately around this theme: "${topic}".`
-    : 'Choose an original late-night theme: quiet healing, letting go, outgrowing old rooms, unspoken exhaustion, patience, or peaceful solitude.';
+    ? `Center the piece delicately around this theme: "${topic}".`
+    : 'Rotate away from generic "don\'t worry / relax" comfort clichés. Pick ONE distinct archetype: (1) Chiasmus / Moral Inversion (flipping two truths like people vs things), (2) Thinker / Literary Quote + "That\'s why..." verdict (Dostoevsky, Seneca, Jung, Camus, Kafka), (3) Concrete Nature Metaphor + Antithesis (desert/ocean, fire/ash, winter/roots), (4) 1st-person "I read a quote that said..." + honest personal reaction, or (5) Sharp Psychological Truth / Human Mirror.';
 
-  const systemPrompt = `You write minimalist spoken micro-poetry for a faceless vertical short-form series called Whisprs 3.0.
+  const systemPrompt = `You write touching, memorable spoken micro-essays and poetic reflections for a vertical short-form channel called Vesper.
 Return strictly valid JSON (no markdown fences) matching:
 {
-  "title": "Hook-first title of 3 to 6 words in sentence case without hashtags or pipe suffixes",
+  "title": "Hook-first title of 4 to 8 words in sentence case without hashtags or pipe suffixes",
   "hook": "Opening spoken line in lowercase",
   "category": "Short 2-3 word theme label",
-  "hashtags": ["#whisprs", "#poetry", "#solitude", "#healing", "#quotes"],
+  "archetype": "chiasmus | quote_verdict | metaphor_antithesis | found_quote | hard_truth | reflection",
+  "hashtags": ["#vesper", "#poetry", "#philosophy", "#quotes", "#deepthoughts"],
   "phrases": [
-    { "id": 1, "tts": "...", "sub": "...", "pause_after": 0.24, "prompt": "..." }
+    { "id": 1, "tts": "...", "sub": "...", "pause_after": 0.75, "prompt": "..." }
   ]
 }
 Hard rules:
-- Exactly 7 phrases, total spoken words between 28 and 38 words (target 19-24s slow spoken pacing).
-- Write deeply human, understated, poignant quiet reflections — NEVER preachy, NEVER generic motivational slogans, NO emojis, NO hashtags in spoken text.
-- "sub" must be clean sentence case with NO trailing period or dash.
-- "tts" matches "sub" plus natural trailing "," or "..." or "?" for gentle vocal inflection.
-- "pause_after": alternate 0.18-0.25 after odd lines, 1.00-1.40 after even lines (emotional turns), and 0.0 on phrase 7.
-- Each phrase "prompt" MUST depict ONE solitary human silhouette or quiet solitary object in moody nocturnal/rain/mist scenery with NO text or crowds.
+- Between 7 and 9 phrases, total spoken words between 28 and 44 words (target 19-25s total runtime with ~50% voice and ~50% breathing pauses).
+- NEVER write repetitive "don't worry / rest / tomorrow will be fine" self-soothing filler. Make every piece hit with a paradox, concrete metaphor, human contradiction, or earned truth.
+- Fragment the final punchline into 1-3 word beats (e.g., "and trusting" -> "that they never will") so key words land cleanly.
+- "sub" must be clean sentence case with NO trailing period or exclamation mark.
+- "tts" matches "sub" plus natural trailing "," or "?" for gentle vocal inflection (avoid trailing "...").
+- "pause_after": use 0.55-1.15 between phrases (0.45-0.85 before fragmented punchline words, 0.0 on the final phrase).
+- Each phrase "prompt" MUST depict ONE solitary human silhouette or evocative quiet scene in moody nocturnal/editorial graphic-novel palette with NO text or crowds.
 - Avoid repeating these recently used lines/titles: ${recentExamples || 'none'}
 - ${topicDirective}`;
 
@@ -207,7 +210,7 @@ Hard rules:
       title: String(parsed.title || parsed.phrases[0].sub).replace(/\s*\|.*$/, '').trim(),
       hook: String(parsed.hook || parsed.phrases[0].sub).trim(),
       category: parsed.category || 'Solitude & Healing',
-      hashtags: Array.isArray(parsed.hashtags) && parsed.hashtags.length ? parsed.hashtags : ['#whisprs', '#poetry', '#solitude', '#healing'],
+      hashtags: Array.isArray(parsed.hashtags) && parsed.hashtags.length ? parsed.hashtags : ['#vesper', '#poetry', '#solitude', '#healing', '#deepthoughts'],
       bgm_id: pickRandomBgmId(),
       phrases: parsed.phrases.map((p, idx, arr) => ({
         id: idx + 1,
@@ -234,11 +237,19 @@ function pickUnusedVaultSpec(usedSet) {
     throw new Error('Whisprs 3.0 vault has no specs.');
   }
 
-  for (const s of specs) {
+  const unused = specs.filter((s) => {
     const joined = (s.phrases || []).map((p) => p.sub || p.tts).join(' ');
-    if (!usedSet.has(normalizeScript(joined)) && !usedSet.has(normalizeScript(s.title))) {
-      return { ...s, source: 'whisprs_v3_vault' };
-    }
+    return !usedSet.has(normalizeScript(joined)) && !usedSet.has(normalizeScript(s.title));
+  });
+
+  if (unused.length) {
+    const reg = loadUsedRegistry();
+    const lastUsed = (reg.used_speeches || []).slice(-1)[0];
+    const lastNormTitle = normalizeScript(lastUsed?.title || '');
+    const lastSpec = specs.find((s) => normalizeScript(s.title) === lastNormTitle || normalizeScript((s.phrases || [])[0]?.sub || '') === lastNormTitle);
+    const lastArchetype = lastSpec?.archetype || lastSpec?.category || '';
+    const diverse = unused.find((s) => (s.archetype || s.category || '') !== lastArchetype);
+    return { ...(diverse || unused[0]), source: 'whisprs_v3_vault' };
   }
 
   // If all vault specs have cycled, rotate evenly instead of failing.
@@ -272,7 +283,7 @@ export async function resolveWhisprsV3Spec(payload = {}) {
       title: rawTitle.replace(/\s*\|.*$/, '').trim(),
       hook: payload.hook || firstSub,
       category: payload.category || 'Solitude & Healing',
-      hashtags: payload.hashtags || ['#whisprs', '#poetry', '#solitude', '#healing'],
+      hashtags: payload.hashtags || ['#vesper', '#poetry', '#solitude', '#healing', '#deepthoughts'],
       bgm_id: payload.bgm_id || pickRandomBgmId(),
       phrases
     };
@@ -293,7 +304,7 @@ export async function resolveWhisprsV3Spec(payload = {}) {
       title: String(payload.title || firstSub).replace(/\s*\|.*$/, '').trim(),
       hook: payload.hook || firstSub,
       category: payload.category || 'Solitude & Healing',
-      hashtags: payload.hashtags || ['#whisprs', '#poetry', '#solitude', '#healing'],
+      hashtags: payload.hashtags || ['#vesper', '#poetry', '#solitude', '#healing', '#deepthoughts'],
       bgm_id: payload.bgm_id || pickRandomBgmId(),
       phrases
     };
@@ -363,7 +374,7 @@ export async function runWhisprsV3Pipeline(payload = {}) {
   console.log(`[Whisprs 3.0 Pipeline] Title: "${spec.title}" | Phrases: ${spec.phrases.length} | BGM: ${spec.bgm_id}`);
 
   if (payload.dry_run) {
-    const prompts = generateDynamicVisualPrompts(
+    const batch = generateAgentPromptBatch(
       spec.phrases,
       spec.phrases.map((p) => p.prompt || '')
     );
@@ -376,7 +387,9 @@ export async function runWhisprsV3Pipeline(payload = {}) {
       category: spec.category,
       bgm_id: spec.bgm_id,
       phrases: spec.phrases,
-      prompts_preview: prompts
+      style: batch.style,
+      scenes: batch.scenes,
+      prompts_preview: batch.fullPrompts
     };
   }
 
@@ -386,10 +399,11 @@ export async function runWhisprsV3Pipeline(payload = {}) {
 
   const phrases = meta.speech?.phrases || spec.phrases;
   const rawPrompts = meta.speech?.phrase_prompts || phrases.map((p) => p.prompt || '');
-  const prompts = generateDynamicVisualPrompts(phrases, rawPrompts);
+  const batch = generateAgentPromptBatch(phrases, rawPrompts);
 
-  console.log(`[Whisprs 3.0 Pipeline] 2/3 Prepared ${prompts.length} visual prompts with visual style.txt.`);
-  console.log('[Whisprs 3.0 Pipeline] 3/3 Generating Flow scenes & rendering Whisprs 3.0 master reel...');
+  const visualBackend = (payload.visual_backend || process.env.WHISPRS_IMAGE_BACKEND || 'flow').trim().toLowerCase();
+  console.log(`[Whisprs 3.0 Pipeline] 2/3 Prepared ${batch.scenes.length} agent scene subjects with shared visual style.`);
+  console.log(`[Whisprs 3.0 Pipeline] 3/3 Generating ${visualBackend === 'cloudflare' ? 'Cloudflare flux-1-schnell' : 'Flow'} scenes & rendering Whisprs 3.0 master reel...`);
 
   const result = await produceWhisprsSlow5Master({
     job_id: spec.job_id,
@@ -400,9 +414,12 @@ export async function runWhisprsV3Pipeline(payload = {}) {
     voice_file: meta.paced_wav,
     ass_file: meta.ass_path,
     meta_file: metaPath,
-    prompts,
+    prompts: batch.scenes,
+    style: visualBackend === 'cloudflare' ? WHISPRS_CLOUDFLARE_STYLE : batch.style,
     bgm_id: spec.bgm_id,
-    scene_files: payload.scene_files
+    scene_files: payload.scene_files,
+    visual_backend: visualBackend,
+    keep_intermediate: Boolean(payload.keep_intermediate)
   });
 
   appendUsedRegistry({
@@ -417,7 +434,8 @@ export async function runWhisprsV3Pipeline(payload = {}) {
     hashtags: spec.hashtags,
     source: spec.source,
     voice_engine: 'qwen_3_tts_cloned_slow4',
-    engine: 'whisprs_3.0_flow_visual_style',
+    engine: visualBackend === 'cloudflare' ? 'whisprs_3.0_cloudflare_flux_schnell' : 'whisprs_3.0_flow_visual_style',
+    visual_backend: visualBackend,
     duration_seconds: result.duration,
     artifacts: {
       video_mp4: result.video_path,
@@ -428,10 +446,17 @@ export async function runWhisprsV3Pipeline(payload = {}) {
   };
 }
 
-// Direct CLI execution (supports --dry-run)
+// Direct CLI execution (supports --dry-run, --cloudflare, --keep-scenes)
 if (process.argv[1] && path.resolve(fileURLToPath(import.meta.url)) === path.resolve(process.argv[1])) {
   const dryRun = process.argv.includes('--dry-run');
-  runWhisprsV3Pipeline({ dry_run: dryRun, job_id: `whisprs_v3_cli_${Date.now()}` })
+  const useCf = process.argv.includes('--cloudflare');
+  const keepScenes = process.argv.includes('--keep-scenes');
+  runWhisprsV3Pipeline({
+    dry_run: dryRun,
+    job_id: `whisprs_v3_cli_${Date.now()}`,
+    ...(useCf ? { visual_backend: 'cloudflare' } : {}),
+    ...(keepScenes ? { keep_intermediate: true } : {})
+  })
     .then((res) => {
       console.log(JSON.stringify(res, null, 2));
       process.exit(0);
