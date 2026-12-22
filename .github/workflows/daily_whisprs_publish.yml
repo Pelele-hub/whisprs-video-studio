@@ -1,10 +1,10 @@
-name: Whisprs 8AM & 8PM Buffer Scheduler
+name: Whisprs Hybrid Scheduler (Schedule & Chill + Buffer)
 
 on:
   schedule:
-    # Run right at 08:00 & 20:00 Casablanca (handles both WET UTC+0 and WEST UTC+1 + backup windows)
-    - cron: '2 7,8,19,20 * * *'
-    - cron: '23 1,9,13,21 * * *'
+    # Run around 09:15 & 20:00 Casablanca + backup/direct flush windows
+    - cron: '2 8,9,19,20 * * *'
+    - cron: '23 1,10,13,21 * * *'
   workflow_dispatch: # Allows manual trigger from GitHub Actions tab anytime
 
 permissions:
@@ -23,9 +23,12 @@ jobs:
         with:
           node-version: 24
 
-      - name: Schedule Upcoming Posts in Buffer (8AM & 8PM Casablanca)
+      - name: Schedule Upcoming Posts (Hybrid S&C + Buffer)
         env:
           BUFFER_WHISPRS_TOKEN: ${{ secrets.BUFFER_WHISPRS_TOKEN || secrets.BUFFER_TOKEN }}
+          SCHEDULENCHILL_TOKEN: ${{ secrets.SCHEDULENCHILL_TOKEN }}
+          SCHEDULENCHILL_ENABLED: 'true'
+          WHISPRS_BUFFERED_SLOTS: '9'
           YT_DIRECT_ENABLED: 'true'
           YT_IMMEDIATE_PUBLIC: 'true'
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
