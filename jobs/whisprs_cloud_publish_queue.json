@@ -2233,7 +2233,7 @@
       "engine": "whisprs_3.0_flow_visual_style",
       "status": "scheduled",
       "createdAt": "2026-12-19T19:56:20.410Z",
-      "publishedAt": null,
+      "publishedAt": "2026-12-22T01:11:49.763Z",
       "scheduledAt": "2026-12-21T00:32:40.185Z",
       "scheduledSlot": "2026-12-21T20:11:00.000Z",
       "scheduledDueAt": "2026-12-21T20:11:00.000Z",
@@ -2264,9 +2264,12 @@
         {
           "channel": "Dailymotion",
           "channelId": "x6xy1eu",
-          "dueAt": "2026-12-21T20:11:00.000Z",
-          "status": "pending_direct",
-          "transport": "dailymotion_direct_immediate"
+          "dueAt": "2026-12-22T01:11:48Z",
+          "status": "sent",
+          "transport": "dailymotion_direct_immediate",
+          "postId": "xc7czj6",
+          "publishedAt": "2026-12-22T01:11:49.763Z",
+          "externalLink": "https://www.dailymotion.com/video/xc7czj6"
         }
       ]
     },
@@ -2329,9 +2332,42 @@
       "videoFilename": "vesper_v3_vesper_found_quote_time_v6_1797710568274.mp4",
       "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_vesper_found_quote_time_v6_1797710568274.mp4",
       "engine": "whisprs_3.0_flow_visual_style",
-      "status": "pending",
+      "status": "scheduled",
       "createdAt": "2026-12-19T20:03:02.691Z",
-      "publishedAt": null
+      "publishedAt": null,
+      "scheduledAt": "2026-12-22T01:11:51.032Z",
+      "scheduledSlot": "2026-12-22T20:22:00.000Z",
+      "scheduledDueAt": "2026-12-22T20:22:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6afb0092ece6dfde5fe41003",
+          "dueAt": "2026-12-22T20:22:00.000Z",
+          "status": "pending_direct",
+          "transport": "youtube_direct_immediate"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b29ce5663db521ce110e605",
+          "dueAt": "2026-12-22T20:22:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Instagram Reels (ve.s.p.e.r)",
+          "channelId": "6b15d5105ead0a865d390240",
+          "postId": "6b29ce5663db521ce110e607",
+          "dueAt": "2026-12-22T20:22:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "channel": "Dailymotion",
+          "channelId": "x6xy1eu",
+          "dueAt": "2026-12-22T20:22:00.000Z",
+          "status": "pending_direct",
+          "transport": "dailymotion_direct_immediate"
+        }
+      ]
     },
     {
       "id": "whisprs_1797711711215_mge3qx",
@@ -2454,5 +2490,5 @@
       "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-21T20:04:41.083Z"
+  "updatedAt": "2026-12-22T01:11:51.032Z"
 }
