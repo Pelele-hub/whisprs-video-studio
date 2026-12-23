@@ -2448,14 +2448,6 @@
       "scheduledDueAt": "2026-12-24T09:15:00.000Z",
       "dispatchedPosts": [
         {
-          "channel": "YouTube Shorts (Vesper's)",
-          "channelId": "1004",
-          "postId": 31476,
-          "dueAt": "2026-12-24T09:15:00.000Z",
-          "status": "scheduled",
-          "transport": "schedulenchill"
-        },
-        {
           "channel": "Facebook Reels (Vesper)",
           "channelId": "6afb007cece6dfde5fe40e7d",
           "postId": "6b2ae02126d3a0dbe53987c7",
@@ -2477,6 +2469,14 @@
           "dueAt": "2026-12-24T09:15:00.000Z",
           "status": "pending_direct",
           "transport": "dailymotion_direct_immediate"
+        },
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6b2c31ada24be2046ff8a6cd",
+          "postId": "6b2c33a3a24be2046ff8ab09",
+          "dueAt": "2026-12-24T09:15:00.000Z",
+          "status": "scheduled",
+          "transport": "planvortex"
         }
       ]
     },
@@ -2550,14 +2550,6 @@
       "scheduledDueAt": "2026-12-25T09:31:00.000Z",
       "dispatchedPosts": [
         {
-          "channel": "YouTube Shorts (Vesper's)",
-          "channelId": "1004",
-          "postId": 31477,
-          "dueAt": "2026-12-25T09:31:00.000Z",
-          "status": "scheduled",
-          "transport": "schedulenchill"
-        },
-        {
           "channel": "Facebook Reels (Vesper)",
           "channelId": "6afb007cece6dfde5fe40e7d",
           "postId": "6b2ae02a26d3a0dbe5398c91",
@@ -2579,6 +2571,14 @@
           "dueAt": "2026-12-25T09:31:00.000Z",
           "status": "pending_direct",
           "transport": "dailymotion_direct_immediate"
+        },
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6b2c31ada24be2046ff8a6cd",
+          "postId": "6b2c33a7a24be2046ff8ab27",
+          "dueAt": "2026-12-25T09:31:00.000Z",
+          "status": "scheduled",
+          "transport": "planvortex"
         }
       ]
     },
@@ -2652,14 +2652,6 @@
       "scheduledDueAt": "2026-12-26T09:47:00.000Z",
       "dispatchedPosts": [
         {
-          "channel": "YouTube Shorts (Vesper's)",
-          "channelId": "1004",
-          "postId": 31478,
-          "dueAt": "2026-12-26T09:47:00.000Z",
-          "status": "scheduled",
-          "transport": "schedulenchill"
-        },
-        {
           "channel": "Facebook Reels (Vesper)",
           "channelId": "6afb007cece6dfde5fe40e7d",
           "postId": "6b2ae0310e2d6912eca48c68",
@@ -2681,6 +2673,14 @@
           "dueAt": "2026-12-26T09:47:00.000Z",
           "status": "pending_direct",
           "transport": "dailymotion_direct_immediate"
+        },
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6b2c31ada24be2046ff8a6cd",
+          "postId": "6b2c33aba24be2046ff8ab45",
+          "dueAt": "2026-12-26T09:47:00.000Z",
+          "status": "scheduled",
+          "transport": "planvortex"
         }
       ]
     },
@@ -2754,14 +2754,6 @@
       "scheduledDueAt": "2026-12-27T10:03:00.000Z",
       "dispatchedPosts": [
         {
-          "channel": "YouTube Shorts (Vesper's)",
-          "channelId": "1004",
-          "postId": 31479,
-          "dueAt": "2026-12-27T10:03:00.000Z",
-          "status": "scheduled",
-          "transport": "schedulenchill"
-        },
-        {
           "channel": "Facebook Reels (Vesper)",
           "channelId": "6afb007cece6dfde5fe40e7d",
           "postId": "6b2ae039a30292cd831d94e4",
@@ -2783,9 +2775,17 @@
           "dueAt": "2026-12-27T10:03:00.000Z",
           "status": "pending_direct",
           "transport": "dailymotion_direct_immediate"
+        },
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6b2c31ada24be2046ff8a6cd",
+          "postId": "6b2c33b0a24be2046ff8ab63",
+          "dueAt": "2026-12-27T10:03:00.000Z",
+          "status": "scheduled",
+          "transport": "planvortex"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-22T20:40:26.407Z"
+  "updatedAt": "2026-12-23T20:48:48.218Z"
 }
