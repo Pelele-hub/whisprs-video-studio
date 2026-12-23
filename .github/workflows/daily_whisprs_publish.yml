@@ -1,4 +1,4 @@
-name: Whisprs Hybrid Scheduler (Schedule & Chill + Buffer)
+name: Whisprs Hybrid Scheduler (PlanVortex + Buffer)
 
 on:
   schedule:
@@ -23,11 +23,13 @@ jobs:
         with:
           node-version: 24
 
-      - name: Schedule Upcoming Posts (Hybrid S&C + Buffer)
+      - name: Schedule Upcoming Posts (Hybrid PlanVortex + Buffer)
         env:
           BUFFER_WHISPRS_TOKEN: ${{ secrets.BUFFER_WHISPRS_TOKEN || secrets.BUFFER_TOKEN }}
-          SCHEDULENCHILL_TOKEN: ${{ secrets.SCHEDULENCHILL_TOKEN }}
-          SCHEDULENCHILL_ENABLED: 'true'
+          PLANVORTEX_CLIENT_ID: ${{ secrets.PLANVORTEX_CLIENT_ID }}
+          PLANVORTEX_CLIENT_SECRET: ${{ secrets.PLANVORTEX_CLIENT_SECRET }}
+          PLANVORTEX_ORGANIZATION_ID: ${{ secrets.PLANVORTEX_ORGANIZATION_ID }}
+          PLANVORTEX_ENABLED: 'true'
           WHISPRS_BUFFERED_SLOTS: '9'
           YT_DIRECT_ENABLED: 'true'
           YT_IMMEDIATE_PUBLIC: 'true'
