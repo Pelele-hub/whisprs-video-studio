@@ -2394,7 +2394,7 @@
       "engine": "whisprs_3.0_flow_visual_style",
       "status": "scheduled",
       "createdAt": "2026-12-19T20:21:51.215Z",
-      "publishedAt": null,
+      "publishedAt": "2026-12-23T20:49:23.976Z",
       "scheduledAt": "2026-12-22T14:48:09.301Z",
       "scheduledSlot": "2026-12-23T20:00:00.000Z",
       "scheduledDueAt": "2026-12-23T20:00:00.000Z",
@@ -2402,9 +2402,12 @@
         {
           "channel": "YouTube Shorts (Vesper's)",
           "channelId": "6afb0092ece6dfde5fe41003",
-          "dueAt": "2026-12-23T20:00:00.000Z",
-          "status": "pending_direct",
-          "transport": "youtube_direct_immediate"
+          "dueAt": "2026-12-23T20:49:21Z",
+          "status": "sent",
+          "transport": "youtube_direct_immediate",
+          "postId": "SPKQGzNcn-g",
+          "publishedAt": "2026-12-23T20:49:23.976Z",
+          "externalLink": "https://www.youtube.com/watch?v=SPKQGzNcn-g"
         },
         {
           "channel": "Facebook Reels (Vesper)",
@@ -2423,9 +2426,12 @@
         {
           "channel": "Dailymotion",
           "channelId": "x6xy1eu",
-          "dueAt": "2026-12-23T20:00:00.000Z",
-          "status": "pending_direct",
-          "transport": "dailymotion_direct_immediate"
+          "dueAt": "2026-12-23T20:49:27Z",
+          "status": "sent",
+          "transport": "dailymotion_direct_immediate",
+          "postId": "xc7tz8a",
+          "publishedAt": "2026-12-23T20:49:29.046Z",
+          "externalLink": "https://www.dailymotion.com/video/xc7tz8a"
         }
       ]
     },
@@ -2787,5 +2793,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T20:48:48.218Z"
+  "updatedAt": "2026-12-23T20:49:29.046Z"
 }
