@@ -2797,7 +2797,93 @@
           "transport": "planvortex"
         }
       ]
+    },
+    {
+      "id": "whisprs_1798156740601_flow1",
+      "jobId": "vesper_v3_flow_boundaries_quiet_1798154573970",
+      "title": "Notice who misses the quieter you",
+      "caption": "the version of you they miss\nis the one that stayed quiet\nthey called you gentle\nwhile you swallowed every doubt\nand honestly\noutgrowing people often feels cold\nuntil you breathe freely\n\n#quotes #poetry #deepthoughts",
+      "hook": "the version of you they miss",
+      "script": "the version of you they miss / is the one that stayed quiet / they called you gentle / while you swallowed every doubt / and honestly / outgrowing people often feels cold / until you breathe freely",
+      "hashtags": "#quotes #poetry #deepthoughts",
+      "videoFilename": "vesper_v3_flow_boundaries_quiet_1798154573970.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_flow_boundaries_quiet_1798154573970.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "scheduled",
+      "createdAt": "2026-12-24T23:59:00.601Z",
+      "scheduledAt": "2026-12-24T23:59:09.039Z",
+      "scheduledDueAt": "2026-12-27T21:04:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6b2c31ada24be2046ff8a6cd",
+          "postId": "6b2db1cb8cc2e5e63cb72977",
+          "dueAt": "2026-12-27T21:04:00.000Z",
+          "status": "scheduled",
+          "transport": "planvortex"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b2db1cb6a8dfd2bf78e4354",
+          "dueAt": "2026-12-27T21:04:00.000Z",
+          "status": "scheduled",
+          "transport": "buffer"
+        },
+        {
+          "channel": "Instagram Reels (ve.s.p.e.r)",
+          "channelId": "6b15d5105ead0a865d390240",
+          "postId": "6b2db1cc20526577bb205270",
+          "dueAt": "2026-12-27T21:04:00.000Z",
+          "status": "scheduled",
+          "transport": "buffer"
+        }
+      ],
+      "scheduledSlot": "2026-12-27T21:04:00.000Z"
+    },
+    {
+      "id": "whisprs_1798156740603_flow2",
+      "jobId": "vesper_v3_flow_seneca_imagination_1798154800",
+      "title": "Why we suffer before anything happens",
+      "caption": "Seneca once wrote\nwe suffer more often in imagination\nthan in reality\nmost of the nights that broke your rest\nnever even arrived by morning\nmeet tomorrow when it arrives\nnot three nights early\n\n#quotes #stoicism #deepthoughts",
+      "hook": "Seneca once wrote",
+      "script": "Seneca once wrote / we suffer more often in imagination / than in reality / most of the nights that broke your rest / never even arrived by morning / meet tomorrow when it arrives / not three nights early",
+      "hashtags": "#quotes #stoicism #deepthoughts",
+      "videoFilename": "vesper_v3_flow_seneca_imagination_1798154800.mp4",
+      "cloudVideoUrl": "https://github.com/Pelele-hub/whisprs-video-studio/releases/download/whisprs-stock-videos/vesper_v3_flow_seneca_imagination_1798154800.mp4",
+      "engine": "whisprs_3.0_flow_visual_style",
+      "status": "scheduled",
+      "createdAt": "2026-12-24T23:59:00.602Z",
+      "scheduledAt": "2026-12-24T23:59:16.121Z",
+      "scheduledDueAt": "2026-12-28T10:19:00.000Z",
+      "dispatchedPosts": [
+        {
+          "channel": "YouTube Shorts (Vesper's)",
+          "channelId": "6b2c31ada24be2046ff8a6cd",
+          "postId": "6b2db1d28cc2e5e63cb72997",
+          "dueAt": "2026-12-28T10:19:00.000Z",
+          "status": "scheduled",
+          "transport": "planvortex"
+        },
+        {
+          "channel": "Facebook Reels (Vesper)",
+          "channelId": "6afb007cece6dfde5fe40e7d",
+          "postId": "6b2db1d289279a2ab679089b",
+          "dueAt": "2026-12-28T10:19:00.000Z",
+          "status": "scheduled",
+          "transport": "buffer"
+        },
+        {
+          "channel": "Instagram Reels (ve.s.p.e.r)",
+          "channelId": "6b15d5105ead0a865d390240",
+          "postId": "6b2db1d33b7750b7ea55aed6",
+          "dueAt": "2026-12-28T10:19:00.000Z",
+          "status": "scheduled",
+          "transport": "buffer"
+        }
+      ],
+      "scheduledSlot": "2026-12-28T10:19:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-24T23:24:35.907Z"
+  "updatedAt": "2026-12-25T00:01:58.735Z"
 }
