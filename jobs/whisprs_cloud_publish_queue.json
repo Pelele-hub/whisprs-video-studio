@@ -2772,7 +2772,7 @@
       "engine": "whisprs_3.0_flow_visual_style",
       "status": "scheduled",
       "createdAt": "2026-12-19T21:44:29.489Z",
-      "publishedAt": null,
+      "publishedAt": "2026-12-27T17:01:00.226Z",
       "scheduledAt": "2026-12-22T20:40:26.407Z",
       "scheduledSlot": "2026-12-27T10:03:00.000Z",
       "scheduledDueAt": "2026-12-27T10:03:00.000Z",
@@ -2796,11 +2796,13 @@
         {
           "channel": "Dailymotion",
           "channelId": "x6xy1eu",
-          "dueAt": "2026-12-27T10:03:00.000Z",
-          "status": "pending_direct",
+          "dueAt": "2026-12-27T17:00:57Z",
+          "status": "sent",
           "transport": "dailymotion_direct_immediate",
-          "error": "Unexpected token 'o', \"no healthy upstream\" is not valid JSON",
-          "lastAttemptAt": "2026-12-27T15:13:44.849Z"
+          "lastAttemptAt": "2026-12-27T15:13:44.849Z",
+          "postId": "xc8u77e",
+          "publishedAt": "2026-12-27T17:01:00.226Z",
+          "externalLink": "https://www.dailymotion.com/video/xc8u77e"
         },
         {
           "channel": "YouTube Shorts (Vesper's)",
@@ -2899,5 +2901,5 @@
       "scheduledSlot": "2026-12-28T10:19:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-27T15:13:44.849Z"
+  "updatedAt": "2026-12-27T17:01:00.227Z"
 }
