@@ -2798,7 +2798,9 @@
           "channelId": "x6xy1eu",
           "dueAt": "2026-12-27T10:03:00.000Z",
           "status": "pending_direct",
-          "transport": "dailymotion_direct_immediate"
+          "transport": "dailymotion_direct_immediate",
+          "error": "Unexpected token 'o', \"no healthy upstream\" is not valid JSON",
+          "lastAttemptAt": "2026-12-27T15:13:44.849Z"
         },
         {
           "channel": "YouTube Shorts (Vesper's)",
@@ -2897,5 +2899,5 @@
       "scheduledSlot": "2026-12-28T10:19:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-26T22:40:03.633Z"
+  "updatedAt": "2026-12-27T15:13:44.849Z"
 }
