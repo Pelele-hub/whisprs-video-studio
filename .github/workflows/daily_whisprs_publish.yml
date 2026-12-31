@@ -2,7 +2,7 @@ name: Whisprs Hybrid Scheduler (PlanVortex + Buffer)
 
 on:
   schedule:
-    # Run around 09:15 & 20:00 Casablanca + backup/direct flush windows
+    # Run around 20:00 Casablanca (1x/day YouTube cadence) + backup/Dailymotion flush windows
     - cron: '2 8,9,19,20 * * *'
     - cron: '23 1,10,13,21 * * *'
   workflow_dispatch: # Allows manual trigger from GitHub Actions tab anytime
@@ -31,8 +31,10 @@ jobs:
           PLANVORTEX_ORGANIZATION_ID: ${{ secrets.PLANVORTEX_ORGANIZATION_ID }}
           PLANVORTEX_ENABLED: 'true'
           WHISPRS_BUFFERED_SLOTS: '9'
-          YT_DIRECT_ENABLED: 'true'
-          YT_IMMEDIATE_PUBLIC: 'true'
+          WHISPRS_SLOT_TIMES: '20:00:00'
+          WHISPRS_MIN_START_ISO: '2027-01-03T18:00:00.000Z'
+          YT_DIRECT_ENABLED: 'false'
+          YT_IMMEDIATE_PUBLIC: 'false'
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

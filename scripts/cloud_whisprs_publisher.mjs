@@ -43,11 +43,15 @@ const BUFFER_API_URL = 'https://api.buffer.com';
 const BUFFER_ORG_ID = '6afb004bbbd80f569946189e';
 const TIMEZONE = 'Africa/Casablanca';
 const PLANVORTEX_ENABLED = hasPlanVortexConfig() && parseBoolEnv(process.env.PLANVORTEX_ENABLED, true);
-const SLOT_TIMES = PLANVORTEX_ENABLED ? ['09:15:00', '20:00:00'] : ['08:00:00', '20:00:00'];
+const SLOT_TIMES = (process.env.WHISPRS_SLOT_TIMES || (PLANVORTEX_ENABLED ? '20:00:00' : '08:00:00,20:00:00'))
+  .split(',')
+  .map(s => s.trim())
+  .filter(Boolean);
 const TARGET_BUFFERED_SLOTS = Math.min(Math.max(Number(process.env.WHISPRS_BUFFERED_SLOTS || (PLANVORTEX_ENABLED ? 9 : 2)), 1), 9);
 const BUFFER_FREE_MAX_SCHEDULED = 9; // Hard cap safely below Buffer Free's 10-post queue limit
 const MIN_LEAD_MS = 20 * 60 * 1000;
-const YOUTUBE_DAILY_MAX = 2;
+const MIN_START_MS = process.env.WHISPRS_MIN_START_ISO ? Date.parse(process.env.WHISPRS_MIN_START_ISO) : NaN;
+const YOUTUBE_DAILY_MAX = Math.max(1, Number(process.env.WHISPRS_YOUTUBE_DAILY_MAX || 1));
 const EXPECTED_SEND_LAG_MS = 6 * 60 * 1000;
 const ROLLING_24H_WINDOW_MS = 24 * 3600 * 1000 + 10 * 60 * 1000;
 const MAX_SLOT_NUDGE_MS = 90 * 60 * 1000;
@@ -220,6 +224,7 @@ export function findNextSafeSlot(postsByChannel, youtubeChannelId) {
     for (const timeStr of SLOT_TIMES) {
       const slotDate = localToUtc(dateStr, timeStr, TIMEZONE);
       if (slotDate.getTime() <= now.getTime() + MIN_LEAD_MS) continue;
+      if (Number.isFinite(MIN_START_MS) && slotDate.getTime() < MIN_START_MS) continue;
       if (isSlotSafe(slotDate, postsByChannel, youtubeChannelId)) {
         return slotDate;
       }
@@ -485,7 +490,7 @@ export async function runDailyWhisprsPublish({ dryRun = false } = {}) {
         const media = await ensurePlanVortexMedia(pvClient, pvContext.orgId, {
           videoUrl: item.cloudVideoUrl,
           filename,
-          isAiGenerated: typeof item.isAiGenerated === 'boolean' ? item.isAiGenerated : true
+          isAiGenerated: typeof item.isAiGenerated === 'boolean' ? item.isAiGenerated : parseBoolEnv(process.env.WHISPRS_PV_AI_GENERATED, false)
         });
         const ytMeta = buildWhisprsYouTubeMetadata(item);
         const results = await scheduleViaPlanVortex(pvClient, pvContext.orgId, {
@@ -821,7 +826,7 @@ export async function runDailyWhisprsPublish({ dryRun = false } = {}) {
           const media = await ensurePlanVortexMedia(pvClient, pvContext.orgId, {
             videoUrl: nextItem.cloudVideoUrl,
             filename,
-            isAiGenerated: typeof nextItem.isAiGenerated === 'boolean' ? nextItem.isAiGenerated : true
+            isAiGenerated: typeof nextItem.isAiGenerated === 'boolean' ? nextItem.isAiGenerated : parseBoolEnv(process.env.WHISPRS_PV_AI_GENERATED, false)
           });
           const ytMeta = buildWhisprsYouTubeMetadata(nextItem);
           const results = await scheduleViaPlanVortex(pvClient, pvContext.orgId, {
